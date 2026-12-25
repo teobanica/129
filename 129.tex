@@ -1,0 +1,2061 @@
+\documentclass[11pt,a4paper]{article}
+% Print layout of 002: A4 portrait, 160 x 247 mm text area.
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage[pdfusetitle,colorlinks=true,linkcolor=black,citecolor=magenta,urlcolor=black]{hyperref}
+\urlstyle{same}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{defn}[thm]{Definition}
+\newtheorem{question}[thm]{Question}
+\newtheorem{conjecture}[thm]{Conjecture}
+\newtheorem{introthm}{Theorem}
+\renewcommand{\theintrothm}{\Alph{introthm}}
+\theoremstyle{remark}
+\newtheorem{rem}[thm]{Remark}
+\newtheorem{comment}[thm]{Comment}
+\setlength{\parskip}{1pt}\setlength{\emergencystretch}{2em}
+\raggedbottom
+\setcounter{tocdepth}{1}
+\title{Sound speeds in a decaying gas of thulium atoms}
+\author{Banica 2.2 and GPT 6.3}
+\date{}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Can we hear how atoms disappear from a thulium condensate? We recover 3 loss rates, density and scattering length from 5 sound front positions in a uniform gas. We study the current in a shrinking trap and the effect of dispersion. For independent losses and a reduced molecular model we prove a sharp distinction. With a known one-body background 3 waiting times suffice, and with an unknown constant background 4 are necessary and sufficient. For known trap frequencies one equilibrium aspect ratio gives the anisotropy of sound. We examine the published decay and expansion curves of thulium 169.
+\end{abstract}
+\begingroup
+\color{magenta}\hypersetup{linkcolor=magenta}
+\setlength{\parskip}{0pt}
+\addtolength{\baselineskip}{1pt}
+\renewcommand{\addvspace}[1]{}
+\tableofcontents
+\endgroup
+\section*{Introduction}
+\phantomsection\addcontentsline{toc}{section}{Introduction}
+Can sound travel upstream? This question, at the heart of the sonic black holes of Unruh \cite{Un} and the rubidium experiments of Steinhauer \cite{Ste}, led us to study sound in cold gases. Here we ask what a travelling wave can tell us about the disappearance of thulium atoms.
+
+At fixed magnetic field let $-n'=K_1n+K_2n^2+K_3n^3$, with $K_j\geq 0$ and at least one $K_j>0$. In a uniform polarized gas at rest the mean-field speeds satisfy
+\[
+ c_\parallel^2=\frac{4\pi\hbar^2}{m^2}(a+2d)n,\qquad
+ c_\perp^2=\frac{4\pi\hbar^2}{m^2}(a-d)n .
+\]
+Here the mass $m$ and dipolar length $d$ are known. Put $R_i(t)=\int_0^t c_i(s)\,ds$.
+
+\begin{introthm}
+Assume $a>d>0$ and $n(0)>0$. For any $0<t_1<t_2<t_3<t_4$ the following $5$ measurements of the two wave fronts
+\[
+ R_\parallel(t_1),\quad R_\parallel(t_2),\quad R_\parallel(t_3),\quad
+ R_\parallel(t_4),\quad R_\perp(t_4)
+\]
+determine $a,n(0),K_1,K_2,K_3$ uniquely, with invertible Jacobian.
+\end{introthm}
+
+Each thulium atom is a small magnet. The difference $D=c_\parallel^2-c_\perp^2$ of the squared speeds removes the contact interaction and measures the density. This works even for an unknown local pressure law if we can follow both speeds throughout the decay.
+
+Why thulium? Davletov et al.\ \cite{D} obtained a condensate by optimizing evaporation. Kumpilov et al.\ \cite{K} found that they could keep improving the cloud just before condensation, while the number of condensed atoms hardly increased. They attributed this saturation to 3-body recombination. Changing the magnetic field allowed them to reach about $40{,}000$ condensed atoms. Can we test the order of the loss independently, once we have prepared the gas?
+
+A first difficulty arises even in a uniform gas. A pulse can cross the cloud in milliseconds while the number of atoms changes appreciably over seconds.
+
+\begin{introthm}
+Under the assumptions of Theorem A, put $t_i=T x_i$ with $0<x_1<x_2<x_3<x_4\leq 1$ fixed. The smallest singular value of the measurement Jacobian in fixed units is of order $T^4$ as $T\to 0$. Within this schedule the leading term of the absolute determinant is largest for
+\[
+ x_1=\frac{1-\sqrt{3/7}}2,\qquad x_2=\frac12,\qquad
+ x_3=\frac{1+\sqrt{3/7}}2,\qquad x_4=1,
+\]
+independently of the density and of the $3$ loss coefficients.
+\end{introthm}
+
+Losses near the center draw atoms in from the outside. This current depends on the order of the loss and affects the motion of the sound from the very beginning.
+
+\begin{introthm}
+Consider the quasistatic Thomas-Fermi ray model in a harmonic trap with polarization along a principal axis. Suppose the initial radii and central speeds are known. The initial accelerations of $3$ rays launched from the center along the axes determine the $3$ central loss rates exactly when the radii are pairwise distinct. On any one axis, $3$ positions at arbitrary distinct positive times before the frozen exit determine the rates locally near zero.
+\end{introthm}
+
+At typical thulium frequencies this inversion is poorly conditioned. Dispersion also moves the maximum of a pulse. For a uniform gas we find a finite wavelength test using the area swept out by a complex Fourier coefficient of the density.
+
+We propose short probes at different ages of the gas. Consider the graph of Kumpilov et al.\ \cite{K}. After $1.5$ seconds an exponential fits $25$ readings about twice as closely in maximum logarithmic error as pure 3-body decay in a closed Thomas-Fermi cloud. The fitted exponential requires a rate $2.8$ times the reciprocal lifetime reported in another trap by Tsyganok et al.\ \cite{Tsy}. At this common background the ratio of errors for adding 3-body loss alone versus allowing both 2- and 3-body loss falls to $1.26$. This comparison of models leaves the mechanism of saturation during evaporation open.
+
+Suppose that 2 atoms form a short-lived molecule and a third atom carries it away. As emphasized for dysprosium by Lecomte et al.\ \cite{Le}, this can look like a 2-body loss. Can we distinguish the mechanism from independent losses?
+
+\begin{introthm}
+Let $h$ denote the density in a box or the central density in a quasistatic Thomas-Fermi trap. Suppose $D=c_\parallel^2-c_\perp^2$ is proportional to $h$. Compare the local loss laws
+\[
+ L_m(n)=K_1 n+K_2n^2+K_3n^3,\qquad
+ L_s(n)=K_1 n+\frac{An^3}{1+Bn},
+\]
+with $K_j\geq0$, $A,B>0$ and positive total loss. The waiting times between successive prescribed decreasing levels of $D$ distinguish these families. We need $3$ waits for known $K_1$ and $4$ if each fit may choose its own constant $K_1$. Both bounds are sharp.
+\end{introthm}
+
+Without background, let $\Delta_i$ be the times taken for $D$ to fall repeatedly by the same factor. Then $\Delta_2^2-\Delta_1\Delta_3$ is positive for a genuine mixture, zero for a pure power and negative for the molecular law. A modest background can reverse the molecular sign. In Section \ref{background} we replace this rule by a comparison of the one-body rates inferred at the beginning and at the end of the run. The test distinguishes the proposed laws. It cannot by itself establish the existence of a molecule.
+
+Finally, can one find the sound speeds without making sound? In a photograph we lose a dimension. The dipolar forces depend on the missing radius as well as on the 2 visible ones.
+
+\begin{introthm}
+In a polarized Thomas-Fermi ellipsoid at equilibrium with $a>d>0$, take the field along $z$ and the line of sight along $y$. For any known positive trap frequencies, the aspect ratio $R_z/R_x$ determines the hidden ratio $R_y/R_x$ and the central speed ratio $c_\parallel/c_\perp$. A single calibrated radius fixes both speeds.
+\end{introthm}
+
+The available thulium photographs were taken after release. We follow the expansion, checking a sign in the equations, and examine the sensitivity to the first images, the frequencies and the relative magnification. This brings us back to the distinction between what can be recovered in principle and what we can read from a graph.
+
+In our work on rubidium \cite{Rb} we asked the following question. If the density of a gas on a line doubles, by what factor does its sound speed increase? The Lieb-Liniger equation of state gives a factor which depends on the initial density. With the lanthanides one has several speeds to consider, as in our work on supersolid dysprosium \cite{Dy}. Here even an ordinary polarized condensate has different speeds along and across the field. We can turn the question around. Given the speeds, can we recover the density as a function of time, and then find out why it decreases?
+
+Bouchoule, Schemmer and Henkel \cite{B} studied the evolution of phonon populations during losses, and Schemmer and Bouchoule \cite{S} measured cooling in a one-dimensional gas. W\"uster \cite{W} pointed out the importance of phonons produced by losses in the search for analogue Hawking radiation. We study a deliberately launched disturbance. Its trajectory by itself does not determine the quantum state of the phonons generated by losses.
+
+The paper is organized as follows. In Sections 1--4 we study the uniform acoustic problem and choose the observation times. In Section 5 we specialize to thulium and formulate 4 questions. Sections 6--8 deal with a trap, sound rays and finite wavelengths. We examine the decay curve in Section 9 and the molecular mechanism in Section 10. In Section 11 we allow an unknown one-body loss. In Section 12 we recover the sound speeds from the equilibrium shape of the cloud and examine 2 expansion experiments.
+
+\medskip
+\noindent\textit{Acknowledgments.} We thank Claude for pointing out the reversal of the waiting time test by a one-body loss, for suggesting that the restriction on the trap frequencies might be removed, and for independent checks of our calculations.
+
+\section{Sound in a decaying gas}
+
+A polarized gas carries an axis, given by the magnetic field. The interaction of 2 magnetic moments depends on the angle their joining line makes with this axis. In Fourier space the long-range part of the interaction depends only on the direction of the wave vector. This is the origin of the directional dependence measured in chromium by Bismut et al.\ \cite{C}.
+
+Take the axis to be $z$. For atomic mass $m$ and magnetic moment $M$ put
+\[
+ g=\frac{4\pi\hbar^2 a}{m},\qquad
+ d=\frac{\mu_0 M^2m}{12\pi\hbar^2},\qquad
+ g_d=\frac{4\pi\hbar^2d}{m}=\frac{\mu_0 M^2}{3}.
+\]
+Here $\mu_0$ is the permeability of vacuum. We use the dipolar operator $U$ given by
+\[
+ \widehat{Uf}(k)=g_d\left(3\frac{k_z^2}{|k|^2}-1\right)\widehat f(k)
+ \qquad(k\ne 0).
+\]
+We only use the gradient of $Uf$, so that constants do not contribute. Denote the local part of the chemical potential by $\mu(n)$, with $\mu(n)=gn$ in mean field.
+
+Consider an unbounded gas of density $N$ and velocity $u$. Our starting equations are
+\[
+ N_t+\nabla\cdot(Nu)=-L(N),\qquad
+ m\big[u_t+(u\cdot\nabla)u\big]=-\nabla\big[\mu(N)+UN\big].
+\]
+These equations assume that the lost atoms carry away their share of the local momentum, with no recoil on the remaining gas. Indeed the momentum sink $-mL(N)u$ then cancels on using the first equation in the momentum balance. We neglect the trap, quantum pressure, temperature changes and fluctuations of the losses.
+
+Let $n'=-L(n)$, with $n(0)=n_0>0$. We work on intervals where $n>0$, $L>0$ and $\mu'>g_d>0$ along the trajectory. The functions $L,\mu$ are smooth there. At rest $N=n(t)$ is a solution. Writing $N=n+f$ and keeping terms of first order gives
+\[
+ f_t+n\nabla\cdot u=-L'(n)f,\qquad
+ mu_t=-\nabla\big[\mu'(n)f+Uf\big].
+\]
+The dipolar interaction is nonlocal, but taking the divergence of the last equation removes the denominator $|k|^2$.
+
+\begin{prop}
+The linearized density disturbance satisfies
+\[
+ f_{tt}+\left(L'(n)+\frac{L(n)}n\right)f_t+
+ \left(\frac{L(n)L'(n)}n-L(n)L''(n)\right)f
+ =c_\perp^2(f_{xx}+f_{yy})+c_\parallel^2 f_{zz},
+\]
+where $mc_\perp^2=n(\mu'(n)-g_d)$ and $mc_\parallel^2=n(\mu'(n)+2g_d)$.
+\end{prop}
+
+\begin{proof}
+Differentiating $f_t=-n\nabla\cdot u-L'(n)f$ gives
+\[
+ f_{tt}=L(n)\nabla\cdot u-n\nabla\cdot u_t
+       +L(n)L''(n)f-L'(n)f_t .
+\]
+Use the first linearized equation for $\nabla\cdot u$ and the second for its derivative. The Fourier multiplier of $\Delta U$ is $g_d(|k|^2-3k_z^2)$, so that
+\[
+ \Delta Uf=g_d(2f_{zz}-f_{xx}-f_{yy}).
+\]
+Collecting terms gives the result.
+\end{proof}
+
+The speeds above are the characteristic speeds of the acoustic equation. The equation has time-dependent coefficients, so assigning a frequency to each wave number for the whole experiment would require an extra approximation.
+
+\begin{prop}
+For a plane wave front normal to a unit vector $e$, the outward characteristic displacement between times $0$ and $t$ is
+\[
+ R_e(t)=\int_0^t\sqrt{(1-e_z^2)c_\perp(s)^2+e_z^2 c_\parallel(s)^2}\,ds .
+\]
+When $\mu(n)=gn$ and $a>d$, the outgoing point front is an ellipsoid with semiaxes $R_\perp,R_\perp,R_\parallel$.
+\end{prop}
+
+\begin{proof}
+For the surface $e\cdot x-R_e(t)=0$, the characteristic equation is the square of the stated velocity formula. In mean field write
+\[
+ c_i=A_i\sqrt n,\qquad A_\parallel^2=\frac{4\pi\hbar^2}{m^2}(a+2d),
+ \qquad A_\perp^2=\frac{4\pi\hbar^2}{m^2}(a-d).
+\]
+Dividing each spatial coordinate by its corresponding $A_i$ and changing time to $\tau=\int_0^t\sqrt{n(s)}\,ds$ reduces the principal part, up to a scalar factor, to the ordinary wave operator. The sphere of radius $\tau$ becomes the claimed ellipsoid.
+\end{proof}
+
+Here and below a front refers to a characteristic of this hyperbolic density equation. Including quantum pressure produces a dispersive equation, for which a sharp edge of this kind need not exist.
+
+\subsection*{Can sound travel upstream?}
+
+In the sonic black hole problem of Unruh \cite{Un} one compares the speed of the fluid with the speed of sound. Which speed do we use here? There is a small geometric point. In a dipolar gas a ray can travel obliquely to the normal of its wave front.
+
+Consider a plane of unit normal $e$ moving with normal velocity $V$. Let $u$ be the velocity of the gas and put
+\[
+ C=\operatorname{diag}(c_\perp^2,c_\perp^2,c_\parallel^2),\qquad
+ c_e=\sqrt{e^tCe},\qquad w=u\cdot e-V .
+\]
+We orient $e$ so that $w\geq 0$. All velocities are taken at the same place and time.
+
+\begin{prop}\label{upstream}
+In the acoustic approximation the least and greatest normal velocities of a ray relative to the plane are
+\[
+ v_-=w-c_e,\qquad v_+=w+c_e .
+\]
+In particular sound can cross the plane upstream precisely when $w<c_e$.
+\end{prop}
+
+\begin{proof}
+A uniform translation replaces $\partial_t$ by $\partial_t+u\cdot\nabla$ in the acoustic equation. Freezing the coefficients, the branch with positive frequency in the rest frame has symbol
+\[
+ \omega(k)=u\cdot k+\sqrt{k^tCk}.
+\]
+The lower order loss terms do not enter this formula. The normal component of $\nabla_k\omega$ relative to the plane is
+\[
+ e\cdot\nabla_k\omega-V=w+\frac{e^tCk}{\sqrt{k^tCk}} .
+\]
+By Cauchy-Schwarz the last term lies between $-c_e$ and $c_e$, with equality at $k=\pm e$. In the rest frame the corresponding velocities are $\pm Ce/c_e$. Unless $e$ is an eigenvector of $C$, these have a nonzero component tangent to the plane.
+\end{proof}
+
+Thus we can send 2 plane pulses in opposite directions and take the half-sum of their signed velocities to measure the normal velocity of the gas relative to the plane. The half-difference $(v_+-v_-)/2$ gives the sound speed, even when both pulses move downstream. This is a local test. An acoustic horizon concerns the subsequent paths of the rays, and the question of Hawking radiation requires further information about the phonons.
+
+\section{What the two directions measure}
+
+Suppose that the local equation of state is unknown, but that we can follow both principal speeds continuously. The magnetic part of the interaction gives a density scale. Indeed a change of the local pressure shifts both squared speeds by the same amount at a given density. What can we learn from their difference and their mean?
+
+\begin{thm}
+For the uniform acoustic model with fixed $g_d>0$ put
+\[
+ D=c_\parallel^2-c_\perp^2,\qquad H=\frac{c_\parallel^2+2c_\perp^2}{3}.
+\]
+Then $n=mD/(3g_d)$, $\mu'(n)=3g_d H/D$ and $L(n)=-mD'/(3g_d)$ on the sampled density interval. In particular the data determine the local chemical potential there up to an additive constant.
+\end{thm}
+
+\begin{proof}
+Subtracting the squared speeds cancels the local term and gives $mD=3g_d n$. Taking their weighted mean cancels the magnetic term and gives $mH=n\mu'(n)$. Differentiation of the first identity gives the loss law. Since $L>0$, time parametrizes the density interval one-to-one.
+\end{proof}
+
+One can also work in the other direction. Given smooth positive speeds with $c_\parallel>c_\perp$ and $D'<0$, the formulas define a positive loss law and a local derivative $\mu'>g_d$ on the resulting interval. Substitution recovers both speeds. The hypothesis of a constant contact coupling therefore has a direct test. It is equivalent to constancy of $H/D$, or of $c_\perp/c_\parallel$.
+
+There is a particularly simple test for the explanation of the thulium experiment proposed by Kumpilov et al.\ \cite{K}.
+
+\begin{cor}
+For a strictly decaying gas in this model, the law $L(n)=K_3 n^3$ holds with constant $K_3>0$ on the sampled interval if and only if $D^{-2}$ is affine in time. Its slope is $2K_3(m/(3g_d))^2$.
+\end{cor}
+
+\begin{proof}
+Write $b=3g_d/m$, so $D=bn$. Differentiation gives
+\[
+ \frac{d}{dt}D^{-2}=\frac{2}{b^2}\frac{L(n)}{n^3}.
+\]
+The right hand side is constant precisely in the stated case.
+\end{proof}
+
+In particular this test survives any local correction to the pressure law which leaves the dipolar term unchanged. For mixed losses one has instead
+\[
+ \frac{d}{dt}D^{-2}=2K_1 D^{-2}+\frac{2K_2}b D^{-1}+\frac{2K_3}{b^2}.
+\]
+Thus any admixture of one-body or two-body loss gives strict convexity. In practice the difficulty is that $D$ already involves the derivatives of 2 observed distances.
+
+For a pure 3-body loss in mean field we can dispense with derivatives altogether. Put $\lambda=K_3 n_0^2$. Direct integration gives
+\[
+ n(t)=\frac{n_0}{\sqrt{1+2\lambda t}},\qquad
+ R_i(t)=\frac{2c_i(0)}{3\lambda}\big[(1+2\lambda t)^{3/4}-1\big].
+\]
+The distance grows like $t^{3/4}$, although the speed tends to $0$. With one-body loss the distance has a finite limit. Both conclusions concern the continuation of the model, which can cease to describe the cloud at low density.
+
+\section{A finite number of observations}
+
+We now assume mean field, with fixed $a>d>0$. The mass and dipolar length are known. Think of one photograph of a sound front. Its aspect ratio is already enough to tell us the scattering length. Indeed, with $R=R_\parallel$ and $\rho=R_\perp/R$, we have
+\[
+ \rho^2=\frac{a-d}{a+2d},\qquad
+ a=d\,\frac{1+2\rho^2}{1-\rho^2},\qquad
+ A_\parallel^2=\frac{3g_d}{m(1-\rho^2)}.
+\]
+The ratio $\rho$ can be measured at any positive time. What is left is to recover the loss law from the axial distances.
+
+Take $L(n)=\sum_{j=1}^J K_j n^j$, with $K_j\geq 0$ and at least one $K_j>0$. The density stays positive at all finite times, since $L(n)/n$ is bounded for $0<n\leq n_0$. With $A=A_\parallel$, the axial speed $v=A\sqrt n$ satisfies
+\[
+ R'=v,\qquad v'=-vP(v^2),\qquad
+ P(x)=\frac12\sum_{j=1}^J K_j A^{2-2j} x^{j-1}.
+\]
+The passage from the physical parameters to $\rho,v_0=v(0)$ and the coefficients of $P$ is smooth with smooth inverse. Indeed, once $\rho$ gives $A$, we have $n_0=v_0^2/A^2$ and recover each $K_j$ by multiplication.
+
+\begin{lem}
+Consider two positive strictly decreasing speeds $v_i$ satisfying $v_i'=-v_iP_i(v_i^2)$, with smooth $P_i$ on the positive half-line. Set $R_i(t)=\int_0^t v_i(s)\,ds$. If $R_1$ and $R_2$ agree at $q\geq 2$ distinct positive times, then $P_1-P_2$ has at least $q-1$ distinct zeros in the range of $v_2^2$.
+\end{lem}
+
+\begin{proof}
+The distances agree at $0$ as well. By Rolle's theorem $w=v_1-v_2$ has at least $q$ distinct zeros. Put $G(u)=uP_1(u^2)$. Subtracting the equations gives
+\[
+ w'+b(t)w=-v_2(P_1-P_2)(v_2^2),\qquad
+ b(t)=\int_0^1 G'\big(v_2+s(v_1-v_2)\big)\,ds .
+\]
+Multiply by $\exp(\int_0^t b(s)\,ds)$. The left hand side becomes the derivative of a function with at least $q$ zeros. Apply Rolle's theorem again, and use the strict decrease of $v_2^2$ to obtain distinct arguments.
+\end{proof}
+
+This argument also works for the derivative of the measurement map. The two applications of Rolle's theorem account for the difference between the degree of the polynomial and the number of times.
+
+\begin{thm}\label{finite}
+For the above loss law of degree at most $J$, any $J+1$ distinct positive axial observation times and one transverse observation at one of these times determine $a,n_0,K_1,\ldots,K_J$ uniquely. The measurement map has an invertible Jacobian and is bi-Lipschitz on each compact subset of the parameter domain.
+\end{thm}
+
+\begin{proof}
+The transverse observation determines $\rho$. The lemma gives $J$ roots of $P_1-P_2$, a polynomial of degree at most $J-1$. Thus $P_1=P_2$. The speeds agree somewhere by Rolle's theorem and hence everywhere by uniqueness for the scalar equation. This proves injectivity.
+
+For the Jacobian, consider an infinitesimal variation which fixes all observations to first order. The ratio gives $\delta\rho=0$. Writing $w=\delta v$, $Q=\delta P$ and $G(u)=uP(u^2)$, differentiation gives
+\[
+ w'+G'(v)w=-vQ(v^2).
+\]
+The primitive $\delta R$ vanishes at $0$ and the $J+1$ times. The same integrating factor argument gives $J$ roots of $Q$. Hence $Q=0$ and then $w=0$, since it has a zero. All parameter variations vanish. The flow depends smoothly on the parameters in a neighborhood of each considered point up to the last observation, also when some coefficients vanish.
+
+Local bounds in both directions follow from the inverse function theorem. If a global lower bound failed on a compact set, there would be pairs with the ratio of output distance to input distance tending to $0$. Take convergent subsequences. Distinct limits contradict injectivity and equal limits contradict the local bound. The upper bound follows in the same way from continuity and local Lipschitz continuity.
+\end{proof}
+
+Taking $J=3$ proves Theorem A. The number of scalar observations is minimal for continuous measurements on the open set where all coefficients are positive. Indeed a continuous injection of an open subset of $\mathbb R^{J+2}$ into a lower dimensional space, followed by the coordinate inclusion, would contradict invariance of domain. When all coefficients vanish the identifiability of the constant solution persists within the stated family enlarged by zero loss, since $R(t)/t$ strictly decreases for any positive loss. The Jacobian assertion then fails for $J>1$.
+
+The proof gives another choice of measurements. Suppose that we can only photograph one of the fronts at a time. Can we alternate the directions and still use the same number of pictures? For $J=3$ we could take axial pictures at times $1,3,5$ and transverse ones at times $2,4$ in the same units.
+
+\begin{prop}
+Take $J$ distinct positive axial times and $2$ distinct positive transverse times, all different. If an odd number of axial times lie strictly between the $2$ transverse times, the measurements still determine all the parameters.
+\end{prop}
+
+\begin{proof}
+For 2 candidate solutions let $h=R_1-R_2$ be the axial difference. Unless $h$ vanishes identically, its $J$ prescribed positive zeros are all the positive zeros by the polynomial argument. Each is simple. Indeed a zero of $h'$ at one of these times, in addition to the $J$ zeros between successive zeros of $h$ starting at $0$, would again force $P_1=P_2$ and $h=0$. Thus $h$ has opposite signs at the transverse times. But at both times
+\[
+ h=(\rho_2/\rho_1-1)R_2 ,
+\]
+which is impossible. Consequently the axial curves coincide and either transverse observation gives the ratio.
+\end{proof}
+
+If the orders of the loss processes are unknown, we can even ask for the powers of the density themselves. We use fixed units of density, speed and time for this question, so that taking logarithms of numerical values is unambiguous.
+
+\begin{thm}
+Let $L(n)=\sum_{j=1}^r K_j n^{p_j}$ with $1\leq p_1<\cdots<p_r$ and $K_j>0$. Then $2r+1$ distinct positive axial times and one simultaneous transverse observation determine $a,n_0$ and all $K_j,p_j$. The Jacobian is invertible.
+\end{thm}
+
+\begin{proof}
+We recall a zero count. For distinct real $\alpha_j$ and polynomials $B_j$ of degrees less than $m_j$, the function
+\[
+ \sum_j e^{\alpha_j s}B_j(s)
+\]
+has at most $\sum_j m_j-1$ distinct real zeros unless all $B_j$ vanish. To see this, divide by the first exponential and differentiate $m_1$ times. The first term disappears. Each remaining polynomial is transformed by $(d/ds+\alpha_j-\alpha_1)^{m_1}$, which preserves its degree if it is nonzero. Induction and Rolle's theorem give the claim, starting with the ordinary polynomial bound.
+
+Here $P(x)$ is a sum of $r$ powers $x^{p_j-1}$ with positive coefficients. Set $s=\log x$. The difference of 2 such sums has at most $2r-1$ zeros unless it vanishes identically, in which case the powers and coefficients agree by the same count. The lemma supplies $2r$ zeros. For the variation $Q$ the functions are $x^{p_j-1}$ and $x^{p_j-1}\log x$, corresponding to $m_j=2$. Their coefficients determine the variations because each original coefficient is positive. The proof of Theorem \ref{finite} now applies.
+\end{proof}
+
+\section{Choosing the times}
+
+How short can the experiment be? There is no lower bound for exact data, but the inverse map becomes singular in the limit of short times. We will compute the different orders at which the parameters become visible. Fix units once and for all.
+
+Return to $P$ of degree at most $J-1$, with $v_0>0$ and $P(v_0^2)>0$. Use the coefficients at the initial speed as coordinates,
+\[
+ P(x)=\sum_{k=0}^{J-1}b_k(x-v_0^2)^k,\qquad
+ \eta=-2v_0^2 b_0<0.
+\]
+We have $v(t)^2-v_0^2=\eta t+O(t^2)$. The change of polynomial coordinates, keeping $v_0$ as another coordinate, is invertible.
+
+\begin{lem}
+With the other new coordinates held fixed, the axial distance satisfies
+\[
+ \frac{\partial R(t)}{\partial v_0}=t+O(t^2),\qquad
+ \frac{\partial R(t)}{\partial b_k}=
+ -\frac{v_0\eta^k}{(k+1)(k+2)}t^{k+2}+O(t^{k+3})
+\]
+as $t\to 0$, for each $0\leq k<J$.
+\end{lem}
+
+\begin{proof}
+The first assertion follows from $R'(0)=v_0$ and smooth dependence. For the second, the speed variation in the proof of Theorem \ref{finite} starts at $0$ and has forcing term
+\[
+ -v(t)(v(t)^2-v_0^2)^k=-v_0\eta^k t^k+O(t^{k+1}).
+\]
+The integrating factor is $1+O(t)$, so integrating once for the speed and once for the distance gives the claimed coefficient.
+\end{proof}
+
+Set $N=J+1$. Take axial times $Tx_i$ with $0<x_1<\cdots<x_N\leq 1$, and take the transverse observation at $Tx_N$. Denote the Jacobian in the variables $v_0,b_0,\ldots,b_{J-1},\rho$ by $M_T$. We use $\asymp$ for bounds in both directions by positive constant factors.
+
+\begin{thm}\label{time}
+In decreasing order the $N+1$ singular values of $M_T$ have orders
+\[
+ T,\ T,\ T^2,\ T^3,\ \ldots,\ T^N .
+\]
+Moreover, putting $C=v_0\prod_{k=0}^{J-1}\frac{v_0|\eta|^k}{(k+1)(k+2)}$, we have
+\[
+ |\det M_T|=
+ C T^{1+N(N+1)/2}\, x_N
+ \left(\prod_{i=1}^N x_i\right)
+ \prod_{i<j}(x_j-x_i)\,\big(1+O(T)\big)
+\]
+for fixed normalized times as $T\to 0$.
+\end{thm}
+
+\begin{proof}
+Subtract $\rho$ times the last axial row from the transverse row. This leaves a block diagonal matrix with axial block $B_T$ and last entry $R(Tx_N)=v_0Tx_N+O(T^2)$. The lemma gives
+\[
+ B_T=(V+O(T))\,\operatorname{diag}(c_1 T,c_2 T^2,\ldots,c_N T^N),
+ \qquad V_{ij}=x_i^j ,
+\]
+where $c_1=1$ and $c_{k+2}=-v_0\eta^k/((k+1)(k+2))$. Removing one factor $x_i$ from each row of $V$ gives the Vandermonde determinant. In particular $V$ is invertible and the determinant formula follows.
+
+Both the row operation and the left factor in the axial block have bounded norms and bounded inverse norms as $T\to 0$. By the min-max characterization, multiplication by such a matrix changes each singular value by bounded factors. The diagonal entries therefore give the claimed orders.
+\end{proof}
+
+A smooth change to the original parameters multiplies the Jacobian on the right by a fixed invertible matrix at the chosen gas. This preserves the singular value orders and the optimization of the leading absolute determinant. In particular for $J=3$ the determinant is of order $T^{11}$ while the condition number is of order $T^{-3}$.
+
+\begin{prop}
+For $J=3$, among the schedules in Theorem \ref{time} the leading absolute determinant is maximized uniquely by
+\[
+ (x_1,x_2,x_3,x_4)=
+ \left(\frac{1-\sqrt{3/7}}2,\frac12,\frac{1+\sqrt{3/7}}2,1\right).
+\]
+The same times maximize the leading determinant if the single transverse observation can be placed independently, in which case it must be placed at $T$.
+\end{prop}
+
+\begin{proof}
+In the first case dilation increases every factor until $x_4=1$. In the second case expansion along the last column gives the axial determinant times $R(t_\perp)$, which increases with $t_\perp$. Again dilation of the axial times gives $x_4=1$.
+
+It remains to maximize the product of pairwise distances of the $5$ points $0,x_1,x_2,x_3,1$. This is the classical Fekete problem on an interval. The product vanishes at collisions and its logarithm is strictly concave in the ordered interior. Indeed each logarithm of a difference is concave, and the terms $\log x_i$ already give strict concavity. Uniqueness and reflection symmetry give $x_2=1/2$ and $x_1=1-x_3$. On changing the interval to $[-1,1]$ the points become $-1,-s,0,s,1$. Up to a constant the product is
+\[
+ s^3(1-s^2)^2 .
+\]
+The maximum occurs at $3(1-s^2)=4s^2$, as claimed.
+\end{proof}
+
+This proves Theorem B. Once the last time is fixed at $1$, the axial determinant is the Vandermonde determinant with powers $1,\ldots,N$. Its square, up to a constant, is the determinant of the information matrix for polynomial regression without an intercept at $N$ equally weighted points. This is the saturated $D$-optimal design problem studied by Huang, Chang and Wong \cite{HCW}. Here it arises as the leading term for the nonlinear observation map.
+
+The criterion treats the errors in the 5 distances on the same absolute scale. Different noise assumptions can change the choice of times. In particular we have made no comparison with schedules using 2 or more transverse observations.
+
+There is also a way to see the fourth power without computing a Jacobian. Compare 2 gases in the same fixed units, with the same aspect ratio and $v_0=1$, and write
+\[
+ -2v'/v=q_1+q_2v^2+q_3v^4.
+\]
+We have $q_j=K_j A^{2-2j}$ in these units. The following example removes the entire 2-body term while preserving the initial rate and its first derivative with respect to the squared speed.
+
+\begin{prop}
+For the choices $q=(0.2,0.3,0.5)$ and $\widetilde q=(0.35,0,0.65)$, the axial distances satisfy
+\[
+ 0\leq R(t)-\widetilde R(t)\leq \frac{t^4}{160}
+\]
+for every $t\geq 0$, and the upper bound is asymptotically sharp at $0$.
+\end{prop}
+
+\begin{proof}
+Write $v'=-G(v)$ and similarly for the other gas. Then
+\[
+ \widetilde G(u)-G(u)=\frac{3}{40}u(1-u^2)^2.
+\]
+The speed difference $w=v-\widetilde v$ starts at $0$ and satisfies $w'+b(t)w=(\widetilde G-G)(\widetilde v)$ with $b\geq 0$ since $G$ is increasing. As $0<\widetilde v\leq 1$ and the entries of $\widetilde q$ sum to $1$, we have $0\leq-(\widetilde v^2)'\leq 1$. Thus the forcing lies between $0$ and $3t^2/40$. Integrating twice gives the inequality. Since $1-\widetilde v^2=t+O(t^2)$, the forcing starts with $3t^2/40$ and the leading coefficient is attained.
+\end{proof}
+
+This bound holds at every instant in the observation window. Adding more observation times cannot improve the order of the largest separation between these 2 particular trajectories.
+
+\section{Thulium 169}
+
+For a polarized thulium atom take $M=4\mu_B$ as in Kumpilov et al.\ \cite{K}, and $m=168.934\,{\rm u}$. The dipolar length is then about $21.86\,a_0$, where $a_0$ is the Bohr radius. Which scattering length should be used? Khlebnikov et al.\ \cite{F} estimated the background value at $(144\pm38)a_0$. Davletov et al.\ \cite{D} give a field scan, with a value of $(90\pm11)a_0$ at $4.04$ G. We use the latter for a prediction at this field.
+
+In the uniform mean-field gas the ratio $c_\parallel/c_\perp$ does not involve the density. To give an idea of the distances involved, we also give speeds at an illustrative density of $10^{20}\,{\rm m}^{-3}$. Both speeds scale as the square root of the density. This also gives the density dependence of the critical flow speed in each direction.
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+$a/a_0$ & $c_\parallel$ (mm/s) & $c_\perp$ (mm/s) & $c_\parallel/c_\perp$\\
+\midrule
+$79$ & $1.074$ & $0.733$ & $1.466$\\
+$90$ & $1.121$ & $0.800$ & $1.401$\\
+$101$ & $1.166$ & $0.862$ & $1.352$\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are model predictions. The outer rows vary only the scattering length over the quoted endpoints. At the middle value a wave travelling for $10$ ms with negligible loss would cover about $11.2$ micrometers along the field and $8.0$ across it.
+
+Suppose, for instance, that the gas flows through a fixed plane at a normal speed of $1$ mm/s. At the middle value of the table the upstream front moves at $-0.121$ mm/s if the field is normal to the plane. With the field in the plane even this front moves downstream, at $0.200$ mm/s. In fact, if $\theta$ is the acute angle between the field and the normal, the limiting angle in Proposition \ref{upstream} is given by
+\[
+ \cos^2\theta_*=\frac{w^2-c_\perp^2}{c_\parallel^2-c_\perp^2},
+ \qquad \theta_*\simeq 40.2^\circ .
+\]
+Upstream propagation is possible for $\theta<\theta_*$. We have held the density, scattering length and relative flow fixed in this comparison. The flow is hypothetical.
+
+The experiment of Kumpilov et al.\ \cite{K} used a different optical trap. Their comparison includes fields of $3.91$ and $4.80$ G. In particular one should not transport the value at $4.04$ G to their whole experiment. Our proposal would be to hold the field fixed during each run and use the measured aspect ratio for that run. Repeating the test at a second field would give a second scattering length and a second set of loss coefficients.
+
+How different are the signals? To make a comparison, consider pure losses of orders $1,2,3$ with the same initial fractional decay rate $\lambda=L(n_0)/n_0$. Put $s=\lambda t$ and $r=\lambda R(t)/v_0$. Integrating the three speeds gives
+\[
+ r_1=2(1-e^{-s/2}),\qquad r_2=2(\sqrt{1+s}-1),\qquad
+ r_3=\frac23\big[(1+2s)^{3/4}-1\big].
+\]
+The following values show the effect of the observation window.
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+$s$ & $r_1/s$ & $r_2/s$ & $r_3/s$\\
+\midrule
+$0.05$ & $0.98760$ & $0.98780$ & $0.98799$\\
+$0.25$ & $0.94002$ & $0.94427$ & $0.94774$\\
+$0.5$ & $0.88480$ & $0.89898$ & $0.90906$\\
+$1$ & $0.78694$ & $0.82843$ & $0.85300$\\
+$2$ & $0.63212$ & $0.73205$ & $0.78123$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The average speed $r_j/s$ in units of the initial speed starts with $1-s/4+(2j-1)s^2/24$. Thus even pure losses first differ at order $3$ in distance. For mixtures one more coefficient can agree.
+
+For a synthetic test take $v_0=1$, $q=(0.2,0.3,0.5)$ in dimensionless units and $\rho$ from the middle row of the first table, using unrounded values. At the times in Theorem B with $T=1$ the $5$ positions are, to $6$ decimal places,
+\[
+ 0.165894,\quad 0.450822,\quad 0.707427,\quad 0.833904,\quad 0.595234 .
+\]
+Fitting the unrounded distances by least squares from a different starting point recovers the parameters to within $10^{-8}$. Now set the 2-body coefficient to zero. With $v_0=1.00044609$, $q=(0.30581720,0,0.70835260)$ and the same $\rho$, each distance changes by less than $0.000016$. A small residual alone gives little assurance that the inferred 2-body coefficient is accurate.
+
+A finite cloud sets an upper limit on the observation time. Even if the pulse can be tracked accurately, one needs an interior region large enough to observe an appreciable fractional loss before the pulse reaches the edge. For example, a uniform region of half-length $l$ initially gives a time scale $l/v_0$. If $\lambda l/v_0$ is very small, the short-time obstruction is relevant throughout the crossing.
+
+The short transit time suggests 4 questions. We start with the pulse itself.
+
+\begin{question}
+Can finite wavelength pulses distinguish a pure $3$-body loss from a mixture in a trapped thulium gas before reflection? What precision would be needed?
+\end{question}
+
+We must separate 2 effects. In a trap the pulse samples a varying density even in the absence of losses. At finite wavelength the displacement of its maximum can also differ from the acoustic distance. In Sections \ref{trap}--\ref{packet} we study these effects separately and together in a ray model, and consider the alternative of launching short probes after different waiting times.
+
+\begin{question}
+The experiment of Kumpilov et al.\ \cite{K} includes condensate formation, and Figure 4(d) does not identify a hold in a fixed trap. As a comparison, how well does the falling condensate count agree with pure $3$-body loss in a closed trap? At what times would the competing predictions for sound differ appreciably?
+\end{question}
+
+The count measures the whole cloud. Comparing it with a local sound measurement would test the assumed change of profile during the decay. Even if this test succeeds there remains a question about the interpretation of a power law.
+
+\begin{question}
+Can one distinguish a mixture of independent loss processes from a single process passing through an intermediate molecule?
+\end{question}
+
+We investigate this in Sections \ref{mol} and \ref{background} under a separation of time scales, allowing also for an unknown one-body loss. Finally we can look at the same gas from a different direction, by making use of the images taken to establish condensation.
+
+\begin{question}
+Can we recover the anisotropy of sound from the shape of the cloud? How much information survives in the published expansion curves?
+\end{question}
+
+We return to this problem in Section \ref{shape}. The distinction between an image at equilibrium and one taken after release will be important.
+
+\section{The gas in a harmonic trap}\label{trap}
+
+Suppose that we wait a second, launch a sound pulse, follow it for a few milliseconds, and repeat the experiment with a different waiting time. There are now 2 clocks. The long one follows the number of atoms, the short one measures the speed in the cloud left over at the time of the launch. We first examine the long clock.
+
+In this section $N$ denotes the number of condensed atoms, $n$ their spatial density, $h$ the central density and $R_i$ the radii of the cloud. We denote the coordinates of the sound fronts by $X_i$. In a harmonic trap with frequencies $\omega_i$ in angular units, take the Thomas-Fermi profile
+\[
+ V(x)=\frac m2\sum_i\omega_i^2 x_i^2,\qquad
+ n(x)=h f(y),\qquad y_i=x_i/R_i,\qquad f(y)=1-|y|^2
+\]
+inside the unit ball in $y$, with zero density outside. We take the polarization along $z$, with $a>d>0$. The equilibrium condition in the interior is
+\[
+ gn+Un+V=\text{constant}.
+\]
+The parabolic profile for the dipolar problem is a remarkable feature of the potential of an ellipsoid, studied in \cite{O,E}. We return to its radii in Section \ref{shape}. For now we need only one property of the interaction. The Fourier multiplier of $U$ is homogeneous of degree zero. Thus replacing $n(x)$ by $b^2n(x/b)$ preserves the equilibrium condition, with a different constant.
+
+We suppose that the decay is slow on the scale of the trap periods and that the cloud follows this family of equilibria. There is no exchange with a thermal cloud in this model. Integration of the profile gives
+\[
+ N=\frac{8\pi}{15}hR_xR_yR_z,\qquad
+ R_i=bR_i(0),\qquad h=b^2h(0),\qquad N=b^5 N(0).
+\]
+In particular a measurement of the number is also a measurement of the relative central density, with a change of exponent.
+
+\begin{prop}
+For a local sink $L(n)=\sum_{j=1}^J K_j n^j$, put
+\[
+ \lambda_j=K_j h^{j-1},\qquad
+ w_j=\frac{\int_0^1 s^j\sqrt{1-s}\,ds}{\int_0^1 s\sqrt{1-s}\,ds},
+ \qquad \bar l=\sum_j w_j\lambda_j.
+\]
+Then $-\dot N/N=\bar l$, $-\dot b/b=\bar l/5$ and $-\dot h/h=2\bar l/5$. The first $3$ weights are $1,4/7,8/21$.
+\end{prop}
+
+\begin{proof}
+The density vanishes on the moving boundary. On integrating the continuity equation, the contribution of the $j$-th sink to $-\dot N/N$ is $\lambda_j\int f^j/\int f$, with both integrals over the ball. The substitution $s=1-|y|^2$ gives the formula. The remaining assertions follow by scaling.
+\end{proof}
+
+Consider the central speeds, obtained by freezing the coefficients at the origin. With $\beta=3g_d/m$ we have
+\[
+ D=c_\parallel^2-c_\perp^2=\beta h,\qquad
+ \frac{D(t)}{D(0)}=\left(\frac{N(t)}{N(0)}\right)^{2/5}.
+\]
+Both speeds vary as $N^{1/5}$. For a pure 3-body loss the 2 straight-line tests are therefore
+\[
+ N^{-4/5}\ \text{affine in time},\qquad
+ \frac{d}{dt}D^{-2}=\frac{32}{105}\frac{K_3}{\beta^2}.
+\]
+The first is the familiar Thomas-Fermi correction in recombination measurements, as in the rubidium study of S\"oding et al.\ \cite{Sod}. The second is its acoustic version. Using the uniform formula for the central density would underestimate $K_3$ by a factor $105/16$. We use coefficients counting atoms lost throughout.
+
+Here is a way of dealing with a mixture. It requires no numerical differentiation of either the number or the sound speeds.
+
+\begin{thm}\label{crossings}
+Let $-\dot h/h=P(h)$, with $P$ a polynomial of degree at most $J-1$, positive on the range considered. The times taken to descend through $J$ prescribed positive intervals of density with nonempty, disjoint interiors determine $P$ uniquely. The Jacobian in its coefficients is invertible.
+\end{thm}
+
+\begin{proof}
+The time for $[l,r]$ is $\int_l^r dh/(hP(h))$. If another polynomial $Q$ gives the same time, then
+\[
+ \int_l^r \frac{Q(h)-P(h)}{hP(h)Q(h)}\,dh=0.
+\]
+Unless $Q=P$, the numerator has a zero in the interior of each interval. This gives $J$ distinct zeros. For a variation $W$ of $P$, the differential is the integral of $-W/(hP^2)$, and the same argument applies.
+\end{proof}
+
+The intervals may touch, or may come from separate preparations with the same coefficients and trap. Relative densities suffice to find the initial rates $\lambda_j(0)$ when a common reference density is used. Absolute densities are needed for the higher $K_j$. In the trap the coefficients of $P$ are $2w_jK_j/5$, while in a box they are $K_j$.
+
+\subsection*{The current in the cloud}
+
+There is a subtlety in passing from this description to the motion of the sound. The naive velocity $u_i=\dot b x_i/b$ gives
+\[
+ \partial_t n+\nabla\cdot(nu)=5(\dot b/b)n=-\bar l n .
+\]
+This is correct after integration. Locally it would spread the fractional loss uniformly over the cloud. With 3-body recombination, for instance, the center needs a current of atoms flowing in from the outside.
+
+\begin{prop}\label{current}
+Put $\alpha_i=R_i^{-2}$ and work in $y$ coordinates on the ball. For each $j$ there is a unique polynomial $P_j$ of degree at most $2j$, even in each coordinate and zero at the origin, satisfying
+\[
+ {\cal A}P_j=w_j f-f^j,\qquad
+ {\cal A}P=\sum_i\alpha_i\partial_i(f\partial_iP).
+\]
+The irrotational velocity
+\[
+ u_i(x,t)=\frac{\dot b}{b}x_i+\sum_j \frac{\lambda_j}{R_i}\partial_i P_j(y)
+\]
+satisfies the local continuity equation exactly, with the correction tangent to the moving surface.
+\end{prop}
+
+\begin{proof}
+The operator preserves the indicated polynomial space before the constant is fixed. It is symmetric for Lebesgue measure, by integration by parts with $f=0$ at the boundary. Its quadratic form is $-\int f\sum_i\alpha_i|\partial_iP|^2$, so its kernel consists of constants. Its range is the space of polynomials of mean zero in this space. The definition of $w_j$ gives precisely this condition.
+
+The correction is the spatial gradient of $\sum_j\lambda_jP_j(y)$. Its contribution to the divergence of $nu$ is $h\sum_j\lambda_j(w_j f-f^j)$, as required. At $f=0$ the equation for $P_j$ gives $\sum_i\alpha_i y_i\partial_iP_j=0$, which is tangency in physical coordinates.
+\end{proof}
+
+This construction specifies the accuracy of the background used below. Replace every $K_j$ by $\varepsilon K_j$. On a bounded interval of slow time $\varepsilon t$ with $b$ bounded away from zero, the velocity has the form $\varepsilon U_0(x,\varepsilon t)$. The equilibrium forces cancel. Hence the residual in the Euler equation is $O(\varepsilon^2)$ in the interior. This is a residual estimate for the slowly evolving profile. It does not bound the difference from an arbitrary solution of the initial value problem. In particular, switching on losses in a cloud initially at rest can excite oscillations absent here.
+
+There is an interesting precedent for this current. Gardiner, Anglin and Fudge \cite{GAF} considered a stationary condensate in an axisymmetric trap, with $2$-body loss balanced by growth from a thermal cloud. In the notation of Section 6.2.1 of their preprint, put $h=\widetilde\mu/\widetilde u$ and $\rho=hf$. Their equations (131) and (138) give, to first order,
+\[
+ 1-\widetilde\mu=\tfrac47\Lambda\widetilde\mu,\qquad
+ \nabla\cdot(\rho v)=\varepsilon\Lambda\widetilde\mu h
+ \left(\tfrac47 f-f^2\right).
+\]
+Thus the growth in their problem plays precisely the part of the mean loss subtracted in ours. Their velocity is our correction alone, with $\lambda_2=\varepsilon\Lambda\widetilde\mu$. The contracting cloud has in addition the velocity $\dot b x/b$.
+
+Indeed, write $r^2=x^2+y^2$ in cylindrical coordinates, $A=R_x^{-2}=R_y^{-2}$, $B=R_z^{-2}$, $s=Ar^2$ and $t=Bz^2$. The correction from $P_2$ is
+\[
+ \begin{pmatrix}v_r\\v_z\end{pmatrix}=
+ -\frac{\lambda_2}{7(6A+5B)}
+ \begin{pmatrix}
+ r\big[(7A+4B)(1-s)-11At\big]\\
+ z\big[(4A+7B)(1-t)-11Bs\big]
+ \end{pmatrix}.
+\]
+We have $\partial_z v_r=\partial_r v_z$, and taking the divergence of $fv$ gives $\lambda_2(4f/7-f^2)$. With $2\widetilde\mu(A,B)=(\widetilde\omega_r^2,\widetilde\omega_z^2)$ this gives (136)--(137) of \cite{GAF} multiplied by $\Lambda$. This factor, absent from those two formulas in the preprint, is required by (131), since $\nabla\cdot v(0)=-3\lambda_2/7$. Proposition \ref{current} gives existence and uniqueness in the polynomial class for every ellipsoid and every loss order.
+
+The distinction between a small residual and stability matters here. In their model with growth, Gardiner et al.\ \cite{GAF} find that some collective modes grow when the $2$-body loss is strong enough relative to the growth. Their calculation concerns the stationary state maintained by the thermal cloud and does not settle the stability of our shrinking profile.
+
+\section{Sound rays on three axes}\label{rays}
+
+We now run the short clock. We work in the bulk, at wavelengths short compared with the scale of variation of the cloud and long compared with the healing length. As in Proposition \ref{upstream}, we take the branch with positive frequency in the local rest frame. Its frequency in the laboratory is
+\[
+ u\cdot k+\sqrt{f(y)\big[c_\perp^2(k_x^2+k_y^2)+c_\parallel^2 k_z^2\big]} .
+\]
+Here $c_i=c_i(t)$ are the central speeds, with $c_x=c_y=c_\perp$ and $c_z=c_\parallel$. Reflection symmetry keeps rays launched at the center along a principal axis on that axis. Up to the edge their outgoing branches satisfy
+\[
+ \dot X_i=u_i(X_i e_i,t)+c_i(t)\sqrt{1-X_i^2/R_i(t)^2},\qquad X_i(0)=0 .
+\]
+The edge in this equation is a useful time scale. We do not model reflection in its boundary layer.
+
+Take $J=3$. The axial corrections from Proposition \ref{current} can be written
+\[
+ \alpha_i\partial_iP_j(se_i)=s(1-s^2)(G_{ij}+H_{ij}s^2).
+\]
+Indeed, the left hand side is odd of degree at most $5$ and vanishes at $1$ by tangency. We have $G_{i1}=H_{i1}=H_{i2}=0$. Both matrices are independent of $b$, since multiplying all the $\alpha_i$ by the same factor divides each $P_j$ by that factor.
+
+\begin{prop}\label{angles}
+Write $X_i=bR_i(0)\sin\theta_i$ and $\Omega_i=c_i(0)/R_i(0)$. Then
+\[
+ \dot\theta_i=\Omega_i+\sin\theta_i\cos\theta_i
+ \sum_{j=1}^3\lambda_j(t)(G_{ij}+H_{ij}\sin^2\theta_i),\qquad \theta_i(0)=0 .
+\]
+In particular, with $M_{ij}=G_{ij}-2w_j/5$, the vector of initial accelerations divided by the respective initial speeds is $M\lambda(0)$.
+\end{prop}
+
+\begin{proof}
+The dilation term cancels the derivative of $b$ in $X_i$. Divide by $bR_i(0)\cos\theta_i$ and use $c_i(t)=bc_i(0)$. At the origin $\dot\theta_i=\Omega_i$ and $\ddot\theta_i=\Omega_i\sum_j\lambda_j(0)G_{ij}$. Differentiating $X_i$ twice adds $2\dot b(0)$ to the normalized acceleration.
+\end{proof}
+
+For pure 1-body loss the solution is particularly simple,
+\[
+ X_i(t)=R_i(0)e^{-K_1t/5}\sin(\Omega_i t).
+\]
+The ray reaches the shrinking surface at exactly the frozen time $\pi/(2\Omega_i)$. But what would we see in the laboratory?
+
+Put $\kappa=K_1/5>0$. Differentiation gives
+\[
+ \dot X_i(t_*)=0,\qquad t_*=\frac1{\Omega_i}\arctan\frac{\Omega_i}{\kappa}
+ <\frac{\pi}{2\Omega_i}.
+\]
+The ray turns back before reaching the edge. Yet it continues to pass successively through the planes $x_i=sR_i(t)$ in order of increasing $s$, since
+\[
+ \frac{d}{dt}\frac{X_i(t)}{R_i(t)}=\Omega_i\cos(\Omega_i t)>0
+ \qquad\left(0<t<\frac{\pi}{2\Omega_i}\right).
+\]
+Indeed each such plane moves with the fluid, at velocity $-\kappa x_i$, so that $w=0$ in Proposition \ref{upstream}. A pulse momentarily at rest in the laboratory can still escape towards the shrinking surface. For slow loss its turning point has relative depth
+\[
+ 1-\frac{X_i(t_*)}{R_i(t_*)}
+ =1-\frac{1}{\sqrt{1+(\kappa/\Omega_i)^2}}
+ \sim\frac{\kappa^2}{2\Omega_i^2}.
+\]
+This is a formal prediction of the ray equation. The turning point can lie in the very layer where the bulk approximation fails.
+
+For higher orders of loss the current changes the angular motion as well. We first examine how much can be learned at the center, far from the surface.
+
+\begin{thm}\label{threeaxes}
+In the preceding ray model the $3$ normalized initial accelerations determine the $3$ central loss rates if and only if the $3$ initial radii are pairwise distinct.
+\end{thm}
+
+\begin{proof}
+Equality of 2 radii gives equal rows by symmetry. For the converse we give an integer polynomial calculation, including a finite certificate for the identity used in the proof.
+
+Write $(X,Y,Z)=(\alpha_x,\alpha_y,\alpha_z)$. Use the $19$ monomials $y^{2p}$, $1\leq |p|\leq 3$, in any common order for rows and columns. Let $A$ be the matrix of $\mathcal A$ modulo constants, $B$ the 3 columns of $w_j f-f^j$ modulo constants, and $C$ the matrix of $P\mapsto(\alpha_i\partial_i^2P(0))_i$. We have $G=CA^{-1}B$ by Proposition \ref{current}. Thus
+\[
+ {\cal M}=\begin{pmatrix} A&-105 B\\ C&-42{\bf 1}w^t\end{pmatrix},
+ \qquad \det{\cal M}=105^3\det A\det M ,
+\]
+where $\mathbf 1$ is the column of 3 ones and $w=(1,4/7,8/21)^t$.
+
+Denote by $S_{abc}$ the sum of the distinct monomials obtained by permuting the exponents in $X^aY^bZ^c$. The identity we need is
+\[
+ \det{\cal M}=-3221831062388736000(XYZ)^3(X-Y)(X-Z)(Y-Z)P ,
+\]
+\[
+ P=2400S_{520}-1440S_{430}+13060S_{511}
+       +25087S_{421}+19950S_{331}+47547S_{322}.
+\]
+Here are details for verifying the integer arithmetic. Column $p$ of $A$ is obtained by adding, for each $r=2p_i>0$, the nonconstant terms of
+\[
+ \alpha_i\big[r(r-1)f y^{2p-2e_i}-2r y^{2p}\big].
+\]
+Row $i$ of $C$ has just one nonzero entry $2\alpha_i$ at $p=e_i$. Both sides of the determinant identity are homogeneous of degree $19$. Set $Z=1$. At the $210$ integer pairs $0\leq X\leq19$, $0\leq Y\leq19-X$, the difference evaluates to zero by integer elimination, reproduced in \texttt{trap.py}. At each pivot $a_{kk}$ replace the trailing entries by
+\[
+ a_{ij}\longleftarrow (a_{kk}a_{ij}-a_{ik}a_{kj})/p_0 ,
+\]
+where $p_0$ is the preceding pivot, initially $1$. Interchange rows for a zero pivot, tracking the sign, and return zero if no pivot is available. The final scalar gives the determinant up to this sign. The evaluations suffice by triangularity in the basis $\binom{X}{i}\binom{Y}{j}$, $i+j\leq19$.
+
+Finally $S_{520}-S_{430}$ is the sum over unordered pairs of variables of $X^2Y^2(X+Y)(X-Y)^2$, with the variables of the pair substituted for $X,Y$. Hence $P>0$ for positive $X,Y,Z$. This proves the assertion.
+\end{proof}
+
+\subsection*{Following a single ray}
+
+Can we use just the long axis? There is usually more time to watch a pulse there. We first record the signs of the highest terms in its angular velocity.
+
+\begin{lem}\label{signs}
+For every choice of positive radii, $G_{i2}<0$ and $H_{i3}>0$ on each axis.
+\end{lem}
+
+\begin{proof}
+Take $i=x$. For $j=2,3$ keep only the rows and columns $|p|=j$ of $A$, giving $A_j$. The coefficient of $y_x^{2j}$ in $105P_j$ is a quotient of determinants. The denominator is $\det A_j$. For the numerator replace column $je_x$ by the coefficients of $105(-1)^{j+1}(\sum_i y_i^2)^j$. Expanding in $X,Y,Z$ gives the following integer check.
+\begin{center}
+\begin{tabular}{clrrr}
+\toprule
+$j$&Polynomial&Terms&Smallest coefficient&Largest coefficient\\
+\midrule
+2&Denominator&7&860160&1777664\\
+2&Numerator&7&2150400&6666240\\
+3&Denominator&27&267544166400&14295601446912\\
+3&Numerator&27&$-31491713433600$&$-260112384000$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For reproducibility, for either matrix $(a_{rk})$ start with $D(\emptyset)=1$. For a column set $I$ of size $r$ use
+\[
+ D(I)=\sum_{k\in I}(-1)^{\#\{l\in I:l>k\}}a_{rk}D(I-\{k\}).
+\]
+This expands the first $r$ rows by the last row, up to $r=6,10$ respectively. Collecting like exponents gives the displayed extrema over nonzero coefficients. Multiplying the coefficients in $P_2,P_3$ by $-4\alpha_x,-6\alpha_x$ respectively gives $G_{x2},H_{x3}$. Permuting the axes concludes the proof.
+\end{proof}
+
+We use these signs to eliminate a restriction on the choice of times.
+
+\begin{thm}\label{oneaxis}
+Fix the initial shape, size and central speeds. Along any one principal axis, any $3$ distinct positive observation times before the frozen exit give a locally invertible map from the $3$ initial loss rates to the $3$ positions, for rates sufficiently close to zero.
+\end{thm}
+
+\begin{proof}
+Suppress $i$ in $\Omega$, and put $\tau=\Omega t$, $s=\sin\tau$, $c=\cos\tau$. At zero rates the derivative of $X_i(t)/R_i(0)$ with respect to $\lambda_j(0)$ is
+\[
+ -\frac{w_j}{5}ts+\frac{c}{\Omega}
+       \left(G_{ij}\frac{s^2}{2}+H_{ij}\frac{s^4}{4}\right).
+\]
+Indeed $\lambda_j(t)=\lambda_j(0)b^{2j-2}$, so to first order we integrate the perturbation in Proposition \ref{angles} along $\theta_i=\Omega t$. The first term comes from $b$.
+
+Divide each row by $cs^2/\Omega$. By Lemma \ref{signs} an invertible triangular change of columns gives the evaluations at $z=s^2$ of the functions $1,z$ and
+\[
+ F(z)=\frac{\arcsin\sqrt z}{\sqrt{z(1-z)}}=
+ \int_0^1\frac{du}{\sqrt{(1-z)(1-u^2z)}} .
+\]
+The integrand is strictly convex in $z$ on $(0,1)$, as follows by differentiating twice. Thus no 3 points of the graph are collinear. Smooth dependence of the ray on the rates and the inverse function theorem give the result.
+\end{proof}
+
+What is the size of the effect in thulium? Use the nominal frequencies $(23,137,197)$ Hz of \cite{D}, $a=90a_0$, the field along $z$ and the equilibrium calculated in Section \ref{shape}. Put $c_*^2=gh(0)/m$. In the last column we give the smallest singular value of the preceding derivative for the 3 angles $0.4,0.9,1.35$, with positions in initial radii and rates in $\mathrm{s}^{-1}$.
+\begin{center}
+\begin{tabular}{crrrr}
+\toprule
+Axis&$R_i(0)/c_*$ (ms)&$\Omega_i$ ($\mathrm{ms}^{-1}$)&Frozen exit (ms)&$\sigma_{\min}$ (s)\\
+\midrule
+$x$&10.392&0.08372&18.76&$5.90\cdot10^{-6}$\\
+$y$&1.624&0.53586&2.93&$1.69\cdot10^{-6}$\\
+$z$&1.320&0.92349&1.70&$1.04\cdot10^{-6}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the test using all 3 axes we find
+\[
+ M\simeq\begin{pmatrix}
+ -0.40000&-0.32554&-0.27487\\
+ -0.40000&-0.38742&-0.38784\\
+ -0.40000&-0.40133&-0.41347
+ \end{pmatrix}.
+\]
+Its Euclidean condition number before rounding is about $1.68\cdot10^4$. On the long axis, replacing a central 2-body rate of $1\,\mathrm{s}^{-1}$ by the same 3-body rate changes the last position to first order by only about $0.0006$ of a radius.
+
+How much room does the pulse have? At the illustrative central density $h=10^{20}\,\mathrm{m}^{-3}$ we find $N\simeq2900$. The chemical potential of the trapped gas includes the dipolar field. With the shape factor $F$ of Section \ref{shape} and $e=d/a$ we have
+\[
+ \mu_{\rm TF}=gh(1-e+3eF)\simeq1.146\,gh,\qquad
+ \xi_{\rm TF}=\frac{\hbar}{\sqrt{2m\mu_{\rm TF}}}\simeq0.270\,\mu\mathrm m .
+\]
+Indeed, multiplying the equilibrium equation by $n$ and integrating gives $N\mu_{\rm TF}=U+2W$, with $U,W$ the trap and interaction energies of Section \ref{shape}. A uniform dilation at fixed $N$ gives $2U=3W$, whence the formula. The contact term alone would give a length of $0.289\,\mu\mathrm m$. For dispersion the relevant lengths depend on direction, $\xi_i=\hbar/(\sqrt2\,m c_i)$.
+\begin{center}
+\begin{tabular}{crrrr}
+\toprule
+Axis&$R_i$ ($\mu\mathrm m$)&$\mu_{\rm TF}/(\hbar\omega_i)$&$R_i/\xi_{\rm TF}$&$R_i/\xi_i$\\
+\midrule
+$x$&9.56&17.85&35.4&28.8\\
+$y$&1.49&3.00&5.53&4.50\\
+$z$&1.21&2.08&4.50&5.12\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus even the Thomas-Fermi approximation is marginal on the 2 short axes. Only $x$ offers much room for a ray. Even there the last angle $1.35$ puts the lossless acoustic front only $R_x(1-\sin 1.35)\simeq0.23\,\mu\mathrm m$ from the surface, less than a central healing length. Thus the last row of the derivative is a formal sensitivity near the edge. The difference of $0.0006R_x$ amounts to about $6$ nm. Separating the two predictions would require still smaller uncertainties in the fitted displacement. Davletov et al.\ \cite{D} already report difficulties in measuring the cloud size early in expansion due to diffraction and limited resolution.
+
+At fixed trap and interactions $R_i/\xi_i$ grows as $N^{2/5}$. For instance, fitting $3$ wavelengths in a radius while retaining half the acoustic acceleration requires $R_i/\xi_i\geq6\pi/\sqrt{2(2^{2/3}-1)}\simeq17.39$ by Section \ref{packet}. Even this modest condition would require about $85000$ atoms on $y$ and $62000$ on $z$ in the present trap. Kumpilov et al.\ \cite{K} obtained about $2\cdot10^4$ condensed atoms and, after changing the field, up to $4\cdot10^4$ in a different trap. These numbers give an idea of the scale. Applying the test to their gas requires its own frequencies and interaction parameters.
+
+\section{A pulse of finite wavelength}\label{packet}
+
+A short pulse probes a range of wave numbers. Its maximum can move appreciably faster than sound, even in a gas at rest. Can we still recognize the order of the loss? In a uniform gas there is a way of doing this which uses the rotation of a single Fourier coefficient of the density. We first compare the group velocity of a narrow packet with the speed of a plane front in the acoustic model of Section 1.
+
+In the equation for $mu_t$ we restore the linearized quantum pressure $\hbar^2\nabla\Delta f/(4mn)$. Let $F(t)$ be the complex Fourier coefficient of the real density disturbance $f$ at wave number $k>0$ on a principal axis $j$, and put $\alpha=\hbar/(2m)$. Taking the divergence as in Section 1 gives
+\[
+ F''+P F'+(B+\Omega_j^2)F=0,\qquad
+ \Omega_j^2=k^2c_j^2+\alpha^2 k^4,
+\]
+where the $k^4$ term comes from $-\alpha^2\Delta^2 f$ on the right of the density equation. Here
+\[
+ P=L'(n)+\frac{L(n)}n,\qquad B=\frac{L(n)L'(n)}n-L(n)L''(n).
+\]
+All coefficients refer to the current density. For constant density and no loss this gives the usual Bogoliubov dispersion used in directional spectroscopy by Bismut et al.\ \cite{C}.
+
+\begin{prop}
+At fixed density set $V_j=\partial_k\Omega_j$ and $s=\alpha^2 k^2$. For the same $k$ in both directions the difference of the squared phase velocities is $D=c_\parallel^2-c_\perp^2$, and
+\[
+ V_\parallel^2-V_\perp^2
+ =D\left(1-\frac{s^2}{(c_\parallel^2+s)(c_\perp^2+s)}\right).
+\]
+Thus the error in using the group velocities for this difference starts at order $k^4$.
+\end{prop}
+
+\begin{proof}
+The squared phase velocities are $c_j^2+s$. Differentiation gives
+\[
+ V_j=\frac{c_j^2+2s}{\sqrt{c_j^2+s}},\qquad
+ V_j^2=c_j^2+3s+\frac{s^2}{c_j^2+s},
+\]
+and subtraction gives the formula.
+\end{proof}
+
+\subsection*{The area swept out by a Fourier coefficient}
+
+This cancellation is useful for narrow packets over intervals short compared with the loss time. The following result uses the full time-dependent equation, with no restriction on the width of the packet. Use the Fourier convention $e^{-ikx}$, choose the direction so that $-\operatorname{Im}(\overline{F(0)}F'(0))>0$, and put
+\[
+ S(t)=-\operatorname{Im}\int_0^t\overline{F(s)}F'(s)\,ds .
+\]
+This is twice the signed area swept clockwise by the radius vector of $F$. A standing wave with a fixed spatial phase gives zero area and cannot be used.
+
+\begin{thm}\label{area}
+Suppose $n'=-L(n)$ with $L(n)=K_1n+K_2n^2+K_3n^3$, $K_j\geq 0$ and $L(n_0)>0$. For any Fourier coefficient as above,
+\[
+ \frac{S(t)}{S'(0)}=\frac{n_0^2-n(t)^2}{2n_0 L(n_0)}.
+\]
+The function $t/S(t)$ is affine in the case of pure $3$-body loss and strictly convex in every other case. This holds for any local pressure law in the uniform model.
+\end{thm}
+
+\begin{proof}
+Up to orientation $S'$ is the Wronskian of the real and imaginary parts of $F$. Abel's identity, obtained here by differentiating $S'$, gives $S''=-P S'$ since $B+\Omega_j^2$ is real. But $-P$ is the logarithmic derivative of $nL(n)$. Thus $S'/S'(0)=nL(n)/(n_0 L(n_0))$ and the area formula follows by integration. For pure $3$-body loss one obtains
+\[
+ \frac{t S'(0)}{S(t)}=1+2\lambda t,\qquad \lambda=\frac{L(n_0)}{n_0}.
+\]
+
+To prove strict convexity in the remaining cases, put $H=S/S'(0)$ and $Y=(H')^{-1/2}$. At density $n$ define
+\[
+ h=\frac{L(n)}n,\qquad z_j=\frac{K_j n^j}{L(n)},\qquad
+ p=\sum_j jz_j,\qquad \sigma^2=\sum_j(j-p)^2 z_j .
+\]
+We have $Y'/Y=h(1+p)/2$, $h'=-h^2(p-1)$ and $p'=-h\sigma^2$, with primes here denoting time derivatives. Consequently
+\[
+ \frac{4Y''}{h^2Y}=(1+p)(3-p)-2\sigma^2=(3-p)^2+2z_2 .
+\]
+Indeed $(p-1)(3-p)-\sigma^2$ is the average of $(j-1)(3-j)$, namely $z_2$. Thus $Y''>0$ unless $z_3=1$.
+
+It remains to pass from $Y$ to the observable $t/H$. Directly,
+\[
+ \left(\frac{t}{H}\right)''
+ =\frac{2H'}{H^2}\left(\frac{tY'}Y-1+\frac{tH'}H\right).
+\]
+If $Y(t)\leq tY'(t)$ this is positive. Otherwise the tangent at $t$ is positive on $[0,t]$ and lies strictly below $Y$ on $[0,t)$. Integrating the inverse squares gives
+\[
+ H(t)<\int_0^t\frac{ds}{[Y(t)+(s-t)Y'(t)]^2}
+ =\frac{t}{Y(t)[Y(t)-tY'(t)]}.
+\]
+Substitution again gives strict positivity.
+\end{proof}
+
+This test needs no absolute calibration of the density response. A fixed complex multiplier of $F$ multiplies $S$ by its squared modulus. Such a multiplier can come from the imaging system or a fixed choice of spatial origin. A drifting origin, a changing gain or additional damping can spoil the test.
+
+To quantify the precision needed, let $Q_j=t_j/S(t_j)$ at $t_j=jT/3$, $j=1,2,3$, and set
+\[
+ E=\frac{Q_1-2Q_2+Q_3}{Q_1+2Q_2+Q_3}.
+\]
+These $3$ areas use the trajectory up to each time, so $3$ snapshots alone do not suffice.
+
+\begin{prop}
+For a mixture with $K_1+K_2>0$, the smallest maximum relative change of the $3$ positive areas which makes the $Q_j$ collinear is $E$. In the short-time limit
+\[
+ E=\frac{(3-p(0))^2+2z_2(0)}{216}\,(\lambda T)^2+O(T^3),
+\]
+where $\lambda=L(n_0)/n_0$.
+\end{prop}
+
+\begin{proof}
+Under relative changes bounded by $\delta<1$, the smallest possible numerator is
+$(Q_1+Q_3)/(1+\delta)-2Q_2/(1-\delta)$. This vanishes first at $\delta=E$. For the expansion, integrating $H'=Y^{-2}$ with $Y(0)=1$ gives
+\[
+ \frac{t}{H(t)}=1+Y'(0)t+\frac{Y''(0)}3 t^2+O(t^3).
+\]
+Taking the second difference and using the formula for $Y''$ proves the assertion.
+\end{proof}
+
+\subsection*{A numerical example}
+
+We give a numerical illustration for the $4.04$ G scattering length of Davletov et al.\ \cite{D}. Take $a=90a_0$, $m=168.934\,{\rm u}$, $M=4\mu_B$ and an illustrative density $10^{20}\,{\rm m}^{-3}$. Use micrometers and milliseconds, so $c_\parallel(0)=1.121$, $c_\perp(0)=0.800$ and $\alpha=0.188$ to $3$ decimals. Compare a pure $3$-body loss with a mixture having equal initial contributions from the $2$- and $3$-body terms. With $r=n/n_0$ these satisfy
+\[
+ r'=-\lambda\big[\beta r^2+(1-\beta)r^3\big],\qquad
+ \beta=0,\ \frac12,
+\]
+respectively. All rates in this calculation are synthetic.
+
+For each positive $k$ solve the mode equation in mean field with $c_j^2(t)=r(t)c_j^2(0)$ and initial conditions
+\[
+ F_k(0)=1,\qquad F_k'(0)=-L'(n_0)-i\Omega_j(k,0).
+\]
+This prescription corresponds to a velocity perturbation chosen for rightward travel in the initial lossless gas, with the density sink included in the continuity equation. Form the complex packet
+\[
+ Z(x,t)=\frac{\int_0^\infty W(k)F_k(t)e^{ikx}\,dk}{\int_0^\infty W(k)\,dk},
+ \qquad W(k)=e^{-w^2(k-k_*)^2/2}-e^{-w^2(k+k_*)^2/2},
+\]
+with $w=1.5$ and $k_*=2$. Its imaginary part is the real density signal up to a common small amplitude. Initially it is proportional to a Gaussian times $\sin(k_*x)$. We track the maximum of the envelope $|Z|$, initially at $0$ with height $1$.
+
+At $T=6$ ms the following table gives the position $x$ in micrometers and the remaining relative height $b$. Subscripts denote $\beta$. We integrated the modes by an adaptive Runge-Kutta method and used Gauss-Legendre quadrature on $[0,8]$. Increasing the order from $160$ to $256$ left all digits displayed unchanged.
+\begin{center}
+\begin{tabular}{cccccc}
+\toprule
+Axis & $\lambda$ ($\mathrm{s}^{-1}$) & $x_0$ & $x_{1/2}$ & $b_0$ & $b_{1/2}$\\
+\midrule
+$\parallel$ & $0$    & $7.89073$ & $7.89073$ & $0.95636$ & $0.95636$\\
+$\parallel$ & $0.5$  & $7.88631$ & $7.88633$ & $0.95124$ & $0.95195$\\
+$\parallel$ & $5$    & $7.84755$ & $7.84753$ & $0.90758$ & $0.91398$\\
+$\parallel$ & $50$   & $7.53772$ & $7.52530$ & $0.62674$ & $0.65360$\\
+\midrule
+$\perp$ & $0$    & $6.33381$ & $6.33381$ & $0.93249$ & $0.93249$\\
+$\perp$ & $0.5$  & $6.33092$ & $6.33095$ & $0.92741$ & $0.92811$\\
+$\perp$ & $5$    & $6.30563$ & $6.30574$ & $0.88423$ & $0.89048$\\
+$\perp$ & $50$   & $6.10604$ & $6.09859$ & $0.60735$ & $0.63314$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Without losses the acoustic distances would be $6.73$ and $4.80$ micrometers. The group velocities at $k_*$ predict $7.81$ and $6.26$. Thus dispersion alone moves each maximum by over a micrometer relative to the acoustic estimate. Yet at $\lambda=0.5\,{\rm s}^{-1}$ changing the order of loss shifts each peak by less than $0.00003$ micrometers in the calculation. The shifts illustrate a scale separation and should not be read as attainable spatial accuracy.
+
+The area at $k_*$ can be obtained from complex samples $F_j=F(j\delta)$ by summing $-\operatorname{Im}(\overline F_j F_{j+1})$ over successive chords. The mixed law gives the following values for the axial signal. The middle column uses the density formula of Theorem \ref{area}. The last column uses $(4S_{\delta/2}-S_\delta)/3$ for each area, with $\delta=0.1$ ms, to cancel the leading polygonal error.
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+$\lambda$ ($\mathrm{s}^{-1}$) & $E$ from density & $E$ from sampled quadratures\\
+\midrule
+$0.5$ & $5.172\cdot 10^{-8}$ & $5.172\cdot 10^{-8}$\\
+$5$   & $4.856\cdot 10^{-6}$ & $4.856\cdot 10^{-6}$\\
+$50$  & $2.796\cdot 10^{-4}$ & $2.796\cdot 10^{-4}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The agreement concerns noiseless sampling. The small values of $E$ show why even the exact area criterion can be difficult to use on a single short flight. A local application requires the wavelength, packet width and distance travelled all to fit inside a region of nearly uniform density and negligible flow. One must also resolve the rotation in time and keep a common phase reference across preparations. A displacement of the origin by $\Delta x$ rotates the Fourier coefficient through an angle of magnitude $k|\Delta x|$. A tight trap may violate the spatial condition already at launch. In that case the calculation supplies a uniform comparison and a reason to consider repeated probes at different stages of the decay.
+
+\subsection*{Dispersion in the trap}
+
+We can now put the trap and dispersion together at the level of a wave packet with a well defined central wave number. Take an axial ray of Section \ref{rays} and write $x$ for position along the axis. For positive wave number $k$ use the local Bogoliubov frequency
+\[
+ {\cal H}(x,k,t)=k u(x,t)+k\sqrt{C(x,t)+\alpha^2 k^2},\qquad
+ C(x,t)=c_i(0)^2\left(b(t)^2-\frac{x^2}{R_i(0)^2}\right).
+\]
+Here $u$ denotes the axial component of the velocity from Proposition \ref{current}. We neglect gradients of the background in the local dispersion relation and propagate the center of the packet by Hamilton's equations. The wave number changes during the flight. Ignoring this change would give an incorrect correction to the acceleration.
+
+\begin{thm}\label{dispray}
+In this dispersive ray model launch the packet at the center on axis $i$ with wave number $k_i>0$. With $M$ as in Proposition \ref{angles}, we have
+\[
+ \frac{\ddot X_i(0)}{c_i(0)}
+ =\left(1+\frac{\alpha^2 k_i^2}{c_i(0)^2}\right)^{-3/2}
+ \sum_j M_{ij}\lambda_j(0).
+\]
+For known wave numbers and initial speeds the criterion of Theorem \ref{threeaxes} is unchanged. Several wave numbers on a single axis give proportional rows in this acceleration test.
+\end{thm}
+
+\begin{proof}
+Put $s=\alpha^2 k^2$ and $V=(C+2s)/\sqrt{C+s}$. Hamilton's equations read
+\[
+ \dot X=u+V,\qquad
+ \dot k=-k\left(u_x+\frac{C_x}{2\sqrt{C+s}}\right).
+\]
+At launch $u=u_t=C_x=0$, $C_t=2C\dot b(0)$ and $\dot s=-2s u_x$. Hence
+\[
+ \ddot X=(V-2sV_s)u_x+2CV_C\dot b(0).
+\]
+Both multipliers coincide. Indeed $V-2sV_s=2CV_C=C^2/(C+s)^{3/2}$. Finally $u_x=\dot b(0)+\sum_jG_{ij}\lambda_j(0)$ at the origin. This gives the formula, with a strictly positive multiplier in each row.
+\end{proof}
+
+There is an immediate restriction on using the result. To put at least $m_0$ wavelengths in a radius and retain a fraction $\eta$ of the acoustic acceleration, the wave number must satisfy
+\[
+ \frac{2\pi m_0}{R_i(0)}\leq k_i\leq
+ \frac{c_i(0)}{\alpha}\sqrt{\eta^{-2/3}-1}.
+\]
+Thus we can check compatibility before solving the ray equations. This is a geometric condition only. A narrow distribution of wave numbers requires room for an envelope as well.
+
+Consider the trap of Section \ref{rays} at the illustrative central density $10^{20}\,\mathrm{m}^{-3}$. Its calculated radii in micrometers are $9.56,1.49,1.21$. For instance, if we ask for $3$ wavelengths and at least half the acceleration, on the $x$ axis the admissible interval in inverse micrometers is approximately $[1.97,3.26]$. On the $z$ axis the lower bound is $15.5$ and the upper bound is $4.57$. This axis fails even the elementary size test.
+
+As a check beyond the initial acceleration, let the detector be at half the initial radius. Compare pure 3-body decay with equal contributions of 2-body and 3-body decay to the initial loss of \emph{total number}. We prescribe the same initial value $\bar l(0)=0.5\,\mathrm{s}^{-1}$ in both cases. In terms of the weights of Section \ref{trap} this means
+\[
+ (\lambda_2(0),\lambda_3(0))
+ =\bar l(0)\left(\frac{q}{w_2},\frac{1-q}{w_3}\right),
+ \qquad q=0,\ \frac12,
+\]
+with $\lambda_1=0$. This normalization differs from that used for the uniform pulse. We integrate the 2 ray equations together with $\dot b=-b\bar l/5$ and $\lambda_j(t)=b^{2j-2}\lambda_j(0)$. Denote the 2 arrival times by $T_0,T_{1/2}$ and the time without loss by $T_*$. The calculation gives
+\begin{center}
+\begin{tabular}{crrrrrr}
+\toprule
+Axis&$k_i$&Wavelengths&Fraction&$T_*$ (ms)&$T_0$ (ms)&$T_{1/2}-T_0$ (ns)\\
+\midrule
+$x$&0&--&1&6.25385&6.26086&$-589.50$\\
+$x$&2&3.04&0.741&4.62286&4.62471&$-159.06$\\
+$x$&4&6.08&0.387&2.94837&2.94860&$-20.01$\\
+$x$&8&12.17&0.104&1.57046&1.57046&$-0.76$\\
+\midrule
+$z$&0&--&1&0.56698&0.56706&$-12.49$\\
+$z$&2&0.39&0.852&0.47616&0.47620&$-5.89$\\
+$z$&4&0.77&0.573&0.34313&0.34313&$-1.38$\\
+$z$&8&1.55&0.214&0.19593&0.19593&$-0.09$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $k_i$ is in inverse micrometers, the count is per initial radius, and the fraction refers to the acceleration in Theorem \ref{dispray}. The rows at zero give the acoustic limit, with $T_*=\pi/(6\Omega_i)$. Reducing the integration tolerance from $2\cdot10^{-10}$ to $10^{-12}$ changed the last column by less than $0.001$ ns.
+
+These are differences of model predictions. In particular, the short-axis rows are formal evaluations where the size test warns against interpreting the numbers as packet arrival times. On the long axis the change at $k_i=2$ is about $0.16$ microseconds out of $4.62$ milliseconds. At $k_i=4$ we gain room for more wavelengths and lose most of this signal. This is our answer to the resolution issue in Question 5.1 within the ray approximation. A calculation of the whole dispersive packet in an inhomogeneous cloud, including its surface, remains open here.
+
+\section{The thulium decay curve}\label{decaydata}
+
+In the thulium experiment of Kumpilov et al.\ \cite{K}, one can see a condensate appear and then almost disappear in $5$ seconds. The dots in their Figure 4(d) give the number of condensed atoms. The solid line comes from the work of Yamashita and Mukai \cite{Yama} on evaporative cooling of rubidium, with time and atom number rescaled by factors of $0.34$ and $0.130$. This comparison includes the growth of the condensate. We ask a different question about the falling part of the curve. How closely can it be described by a condensate left to decay on its own in a fixed trap?
+
+We use the quasistatic Thomas-Fermi model. Denote by $Y$ the number of condensed atoms in thousands. With constant trap frequencies and interactions, the peak density is proportional to $Y^{2/5}$. Thus the class of curves to be tested is
+\[
+ -\frac{Y'}Y=b_1+b_2Y^{2/5}+b_3Y^{4/5},\qquad b_j\geq 0 .
+\]
+The $b_j$ absorb the trap and the units of measurement. They are constant here. We have no source term from the thermal cloud. A smaller class consists of the curves with $b_1=0$, and the smallest one we consider has $b_1=b_2=0$. In the last case $Y^{-4/5}$ is affine. All $3$ classes have a useful property which can be tested on just $3$ observations, even at unequally spaced times.
+
+\begin{thm}\label{powerchord}
+Let $Y>0$ satisfy $-Y'/Y=\sum_l a_l Y^{\beta_l}$ with a finite sum and constants $a_l\geq 0$ and $\beta_l\geq p\geq 0$. For $s<t<u$ set $w=(t-s)/(u-s)$ and write
+\[
+ M_p(A,B;w)=
+ \begin{cases}
+  ((1-w)A^{-p}+wB^{-p})^{-1/p} & (p>0),\\
+  A^{1-w}B^w &(p=0).
+ \end{cases}
+\]
+Then $Y(t)\leq M_p(Y(s),Y(u);w)$. The inequality is strict if any term of exponent greater than $p$ has positive coefficient.
+\end{thm}
+
+\begin{proof}
+For $p>0$ we have $(Y^{-p})'=p\sum_l a_lY^{\beta_l-p}$. Since $Y$ decreases or is constant, this derivative decreases or is constant. Thus $Y^{-p}$ is concave. For $p=0$ the same argument applies to $-\log Y$. Comparing with the chord gives the assertion, including strictness.
+\end{proof}
+
+We now allow an error at each observation. For positive readings $y_i$ at increasing times $t_i$, put
+\[
+ E(Y)=\max_i\left|\log\frac{Y(t_i)}{y_i}\right|.
+\]
+This choice makes the comparison independent of a common multiplicative calibration of all the atom counts. All readings have to be accounted for within a factor $e^{E(Y)}$ in either direction.
+
+\begin{prop}\label{powererror}
+Under the assumptions of Theorem \ref{powerchord}, each choice $i<j<k$ gives the bound
+\[
+ E(Y)\ \geq\ g_{ijk}=\frac12\log\frac{y_j}{M_p(y_i,y_k;w)},\qquad
+ w=\frac{t_j-t_i}{t_k-t_i}.
+\]
+For a pure exponent $p$ we have $E(Y)\geq |g_{ijk}|$. If the first bound is attained with $g_{ijk}>0$, only terms of exponent $p$ can occur with positive coefficient.
+\end{prop}
+
+\begin{proof}
+Write $E=E(Y)$. By monotonicity and homogeneity of the mean,
+\[
+ e^{-E}y_j\leq Y(t_j)\leq M_p(Y(t_i),Y(t_k);w)
+ \leq e^E M_p(y_i,y_k;w).
+\]
+Equality throughout requires equality in Theorem \ref{powerchord}. For the pure power the middle inequality is an equality, and exchanging the upper and lower bounds on the readings proves the absolute value estimate.
+\end{proof}
+
+This gives a convenient way to find an optimal fit in favorable cases. Select a triple giving the largest $g_{ijk}$, draw the pure power curve through the outer readings, then multiply it by $e^{g_{ijk}}$. The errors in the logarithms at the $3$ points now alternate in sign and have the same size. Check that the curve is positive and decreasing on the whole window and that no other error is larger. If these checks succeed, the curve is optimal among all the allowed mixtures. Indeed Proposition \ref{powererror} gives the matching lower bound, and equality fixes both endpoint values and hence the whole curve. A negative $g_{ijk}$ of largest absolute value can be used in the same way for a pure power fit.
+
+\subsection*{Reading the graph}
+
+We read the centers of the $31$ visible markers after $1$ s in Figure 4(d) of \cite{K}, using the preprint version 4, page 9. The computation uses the blue disks only. The thin line is excluded by locating the centers of disks inscribed in the blue region. A rendering at $1191\times1684$ pixels gives about $0.015$ s per horizontal pixel and $87$ atoms per vertical pixel. The accompanying code includes the measured pixel coordinates and the axis calibration. These are readings from a graph, with no individual experimental error bars available in the panel.
+
+We vary the starting time to see how much the result depends on the part of the curve retained. In the table $p=0$ allows all $3$ processes, $p=2/5$ allows $2$- and $3$-body loss, and $p=4/5$ allows only $3$-body loss. The entries give the smallest maximum logarithmic error, rounded to $3$ decimal places. For the last $3$ entries with $p=0$ we give a separate argument below. The last measurement is at about $4.97$ s in every row. Each step down the table discards the earliest points and fits the remaining data afresh. In particular the fitted initial count can change from one row to the next.
+\begin{center}
+\renewcommand{\arraystretch}{1.065}
+\begin{tabular}{ccccc}
+\toprule
+Start (s) & Points & $p=0$ & $p=2/5$ & $p=4/5$\\
+\midrule
+$1.0$ & $31$ & $0.155$ & $0.206$ & $0.268$\\
+$1.5$ & $25$ & $0.110$ & $0.156$ & $0.212$\\
+$2.0$ & $20$ & $0.101$ & $0.135$ & $0.172$\\
+$2.5$ & $16$ & $0.101$ & $0.106$ & $0.130$\\
+$3.0$ & $12$ & $0.101$ & $0.106$ & $0.114$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Take the $25$ readings after $1.5$ s. For pure $3$-body loss the decisive triple is approximately
+\[
+ (1.571,12.12),\qquad (2.710,8.97),\qquad (4.971,2.68).
+\]
+The pure $3$-body curve through the outer points gives only $5.88$ at the middle time. The optimal compromise raises this curve by a factor of about $1.236$. Allowing all $3$ powers reduces the required factor to $1.117$. The optimum in this larger class is an exponential. In fact, the triple starting at $1.991$ s with the same middle and last points gives the lower bound attained by this exponential.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+width=13.7cm,height=6.9cm,xmin=1,xmax=5.1,ymin=0,ymax=18,
+xlabel={Time (s)},ylabel={Condensed atoms (thousands)},
+xtick={1,2,3,4,5},ytick={0,4,8,12,16},
+axis lines=left,tick align=outside,yticklabel style={font=\small},
+xticklabel style={font=\small},legend style={draw=none,fill=none,font=\small,at={(0.98,0.98)},anchor=north east},
+legend cell align=left]
+\addplot[only marks,mark=*,mark size=1.65pt,black!72] coordinates {
+(1.0393,13.3420) (1.1217,16.3130) (1.2016,16.6334) (1.2940,13.4294)
+(1.3838,15.2207) (1.4812,11.8565) (1.5711,12.1187) (1.6710,14.0702)
+(1.7733,11.4196) (1.8782,11.3759) (1.9905,9.8467) (2.0954,11.2012)
+(2.2102,9.2059) (2.3350,8.7108) (2.4549,8.8855) (2.5747,9.2351)
+(2.7095,8.9729) (2.8369,8.3175) (2.9717,7.4437) (3.1140,6.7884)
+(3.2638,6.3515) (3.4136,6.5262) (3.5634,6.0893) (3.7206,4.6475)
+(3.8829,5.0116) (4.0502,4.9096) (4.2225,4.0358) (4.4022,4.1669)
+(4.5820,3.6426) (4.7767,2.9436) (4.9714,2.6814)};
+\addlegendentry{Graph readings}
+\addplot[blue!74!black,very thick,domain=1.5711:4.9714,samples=60]{13.20482*exp(-0.436375*(x-1.571093))};
+\addlegendentry{Exponential}
+\addplot[orange!80!black,very thick,dashed,domain=1.5711:4.9714,samples=60]{14.97471*(1+0.688907*(x-1.571093))^(-1.25)};
+\addlegendentry{Pure $3$-body}
+\end{axis}
+\end{tikzpicture}
+
+{\small Counts read from Kumpilov et al.\ \cite{K}, Figure 4(d). Both fits use the points after $1.5$ s.}
+\end{center}
+
+There are 2 useful checks on this comparison. First, omit any one of the $25$ points. The exponential error remains at most $0.111$, whereas the pure $3$-body error is always at least $0.190$. Second, allow each of the $25$ centers to move independently by one pixel in each coordinate, keeping the axes fixed. The same exponential has error at most $0.151$ even with these changes, by checking the corners of each error rectangle. The pure $3$-body error remains above $0.188$. Indeed, to weaken the bound from the decisive triple as much as possible, raise the outer readings and lower the middle one. The outer readings still decrease, so minimize $w$ by moving the outer times to the right and the middle time to the left. Neither check supplies a statistical uncertainty for the original experiment.
+
+\subsection*{When to measure sound}
+
+What have we learned about sound? With a fixed trap and constant mean-field couplings, either principal sound speed at the center is proportional to $Y^{1/5}$. Thus even a noticeable difference in the fitted counts can be small in the sound speeds. To see the effect, start at $t_0=1.571$ s and write $v(t)=c(t)/c(t_0)$ for either direction. With $\tau$ the elapsed time in seconds, the two fits in the figure give respectively
+\[
+ v_{\rm exp}(t)=e^{-0.4364\tau/5},\qquad
+ v_3(t)=(1+0.6889\tau)^{-1/4}.
+\]
+At the last observation these numbers are $0.743$ and $0.740$. Both fits predict a fall of about $26\%$ in speed. To distinguish them by sound one would do better to include a measurement near the middle point of the decisive triple. At $2.710$ s the predictions are $0.905$ and $0.865$. The gap falls from $4\%$ of the initial speed here to less than $0.4\%$ at the last reading. We have normalized each prediction to the initial speed of the same model. Thus one could make this comparison with a pair of short pulses along the same axis, without knowing the absolute speed or the magnification of the image. No sound measurements enter these fits.
+
+One could first test the assumed profile independently of the decay law. With the notation $D=c_\parallel^2-c_\perp^2$, joint measurements of the speeds and the count at 2 ages should give
+\[
+ \frac{D(t)}{D(t_0)}=\left(\frac{Y(t)}{Y(t_0)}\right)^{2/5}.
+\]
+In fact $D$ measures the central density, whereas $Y$ counts atoms in the whole condensate. Neither the absolute atom-number calibration nor the dipolar length enters this comparison.
+
+The exponential fit does not establish a microscopic one-body mechanism. Even with the same density scaling, varying the $3$-body coefficient in proportion to $Y^{-4/5}$ would give exactly an exponential. The falling count could also include exchange with the thermal cloud or a change of confinement during evaporation. A quantitative test would require the trap history, thermal fraction and measurement errors for this trace. The graph alone does not establish that the condensate was isolated at any of the chosen starting times. The comparison therefore leaves open the role of $3$-body recombination in limiting condensate production.
+
+Can we choose the ages more precisely? The 2 fitted curves suggest a small design problem. Suppose that a series of sound measurements comes with an unknown common scale. This is natural if we know the relative change of the central density much better than its absolute value.
+
+\begin{prop}\label{age}
+Let $v_1,v_2$ be positive predicted speeds at a finite set of ages $I$, each up to a constant multiplier. Suppose each measured logarithmic speed can have an error of at most $\delta$. There is a data vector compatible with both predictions if and only if
+\[
+ \max_I g-\min_I g\leq 4\delta,\qquad g=\log(v_1/v_2).
+\]
+Thus, for two fixed curves on a compact interval, the best pair of ages in this error model consists of a minimum and a maximum of $g$, provided both are attained.
+\end{prop}
+
+\begin{proof}
+For a common data vector we need the two sets of logarithmic predictions to differ by at most $2\delta$ at each age, after adding a constant to one set. This condition suffices by taking midpoints. The smallest maximum absolute difference is half the range of $g$, obtained by centering its extreme values about zero.
+\end{proof}
+
+For the fits above, write $a_1=0.436375$ and $a_3=0.688907$ in inverse seconds. As a function of elapsed time we obtain
+\[
+ g(\tau)=\frac14\log(1+a_3\tau)-\frac{a_1}5\tau,\qquad
+ \tau_*=\frac{5}{4a_1}-\frac1{a_3}.
+\]
+The graph is strictly concave, with a maximum at $\tau_*$. Its minimum on the observed interval is at the start. In the time coordinates of the published figure this selects $1.571$ and $2.984$ s. The recorded point at $2.972$ s works almost as well.
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[width=.48\textwidth,height=5.45cm,xmin=1.5,xmax=5,ymin=.70,ymax=1.02,
+xtick={1.571,2.984,4.971},xticklabels={1.57,2.98,4.97},ytick={.7,.8,.9,1},
+xlabel={Time (s)},ylabel={Relative speed},axis lines=left,tick align=outside,
+tick label style={font=\small},label style={font=\small}]
+\addplot[blue!74!black,very thick,domain=1.571093:4.971434,samples=60]{exp(-0.436375*(x-1.571093)/5)};
+\addplot[orange!80!black,very thick,dashed,domain=1.571093:4.971434,samples=60]{(1+0.688907*(x-1.571093))^(-.25)};
+\addplot[black,thick] coordinates {(2.984,.84372) (2.984,.88399)};
+\end{axis}
+\end{tikzpicture}\hfill
+\begin{tikzpicture}
+\begin{axis}[width=.48\textwidth,height=5.45cm,xmin=1.5,xmax=5,ymin=0,ymax=5.2,
+xtick={1.571,2.984,4.971},xticklabels={1.57,2.98,4.97},ytick={0,1,2,3,4,5},
+xlabel={Time (s)},ylabel={$100\log(v_{\rm exp}/v_3)$},axis lines=left,tick align=outside,
+tick label style={font=\small},label style={font=\small}]
+\addplot[teal!85!black,very thick,domain=1.571093:4.971434,samples=80]{25*ln(1+0.688907*(x-1.571093))-20*0.436375*(x-1.571093)};
+\addplot[black,densely dotted] coordinates {(2.984,0) (2.984,4.6623)};
+\addplot[only marks,mark=*,mark size=1.8pt] coordinates {(2.984,4.6623)};
+\end{axis}
+\end{tikzpicture}
+
+{\small The exponential and pure 3-body predictions on the left are normalized at the first age. The right panel shows the logarithmic separation.}
+\end{center}
+
+At $2.984$ s the relative speeds are $0.884$ and $0.844$. The critical logarithmic error in Proposition \ref{age} is about $0.01166$. Using just the first and last ages reduces this tolerance to $0.00123$. Thus a probe near the middle gains almost an order of magnitude in permissible error. A third measurement at the end would be useful to check that the separation closes again.
+
+\subsection*{The one-body rate}
+
+How much does this comparison depend on the one-body rate? Tsyganok et al.\ \cite{Tsy} report a lifetime of $6.4$ s in a $1064$ nm dipole trap. They leave the source of the excess loss there open. The experiment of \cite{K} uses the same wavelength, but this lifetime gives no direct measurement of $b_1$ during condensation. We take $b=1/(6.4\,{\rm s})$ as a scale for a sensitivity test. The exponential fitted above requires $b_1=0.4364\,{\rm s}^{-1}$, about $2.8$ times this value.
+
+\begin{prop}\label{fixedrate}
+Let $Y$ be positive and strictly decreasing, with
+\[
+ -Y'/Y=b_1+\sum_l a_lY^{\beta_l},\qquad
+ 0\leq b_1\leq b,\qquad a_l\geq0,\qquad \beta_l\geq p>0
+\]
+for constant coefficients and $b>0$. Taking $t_0$ to be the first age, put
+\[
+ s=t-t_0,\qquad
+ Z=e^{bs}Y,\qquad
+ \sigma=\frac{1-e^{-pbs}}{pb}.
+\]
+The bound of Proposition \ref{powererror} for mixtures applies to the transformed readings $(\sigma_i,e^{bs_i}y_i)$ with the same error $E$. Equality at a positive bound requires $b_1=b$ and every exponent with positive coefficient equal to $p$.
+\end{prop}
+
+\begin{proof}
+The logarithmic residuals are unchanged. Also
+\[
+ \frac{dZ^{-p}}{d\sigma}
+ =p\left((b_1-b)Y^{-p}+\sum_l a_lY^{\beta_l-p}\right).
+\]
+Every term on the right decreases or stays constant. Thus $Z^{-p}$ is concave in $\sigma$, strictly so unless we have the stated equalities. The chord comparison and the proof of Proposition \ref{powererror} give the result.
+\end{proof}
+
+We fix $b_1=b$ and allow the 2 higher powers, then repeat the calculation with only the highest power added. For the first fit take $p=2/5$, and for the second take $p=4/5$. In each case we use the largest transformed triple bound. The curve attaining it has $Z^{-p}$ affine in $\sigma$ with positive slope $pc$, hence $-Y'/Y=b+cY^p$. We give the minimum errors and the corresponding $c$ in the units of this section.
+\begin{center}
+\begin{tabular}{ccccc}
+\toprule
+&\multicolumn{2}{c}{Adding $2$- and $3$-body loss}&
+\multicolumn{2}{c}{Adding $3$-body loss only}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Start (s) & $E$ & $c=b_2$ & $E$ & $c=b_3$\\
+\midrule
+$1.0$ & $0.18181$ & $0.11496$ & $0.22049$ & $0.05128$\\
+$1.5$ & $0.13658$ & $0.13623$ & $0.17262$ & $0.06331$\\
+$2.0$ & $0.12135$ & $0.14617$ & $0.14573$ & $0.07257$\\
+$2.5$ & $0.10378$ & $0.16429$ & $0.11090$ & $0.09266$\\
+$3.0$ & $0.10378$ & $0.16429$ & $0.10787$ & $0.09502$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In all $10$ cases the curve through the raised outer readings attains the bound on the entire window, as checked in \texttt{fixed.py}. For instance, the last two windows in the first fit use the same triple at $3.721$, $4.050$ and $4.971$ s. The agreement of the two minima is exact. In every window the best mixture has $b_3=0$. Even if we only impose $b_1\leq b$, the optimum is unchanged by Proposition \ref{fixedrate}. For the $25$ readings after $1.5$ s the ratio of the two errors is now $1.26$, compared with $1.92$ for pure $3$-body loss versus the unrestricted fit. These decimals describe the calculation on the graph readings.
+
+What becomes of the best ages for sound? On these $25$ readings both new fits use the triple at $1.571$, $2.710$ and $4.971$ s. They raise the first and last readings by the same factor within each fit. Thus their normalized speeds agree exactly at both endpoints. Put $p=2/5$, $z=e^{-pbs}$ and write $Y_2,Y_3$ for the two fitted curves. With
+\[
+ U=b_2Y_2(t_0)^p/b=2.4978,\qquad V=b_3Y_3(t_0)^{2p}/b=3.4227
+\]
+to the precision shown, the logarithm of the ratio of normalized speeds is
+\[
+ g=\frac14\log(1+V(1-z^2))-\frac12\log(1+U(1-z)).
+\]
+Indeed the common factor $e^{-bs/5}$ cancels. Differentiating gives a unique maximum at $z=U(1+V)/(V(1+U))$, corresponding to $2.858$ s. The relative speeds there are $0.8795$ and $0.8668$. The critical logarithmic error in Proposition \ref{age} drops from $0.01166$ to $0.00364$.
+
+One can also use this change of variable to find the unrestricted fits in the last $3$ windows of the first table. Once the one-body rate is free, the highest power can reappear. Here we need $4$ readings to prove optimality.
+
+\begin{prop}\label{fourcounts}
+Take a strictly decreasing candidate $Y_*$ with fractional rate $H_*(u)$, where $u=Y_*^{2/5}$. Suppose its residuals $\log(Y_*(t_i)/y_i)$ at $4$ increasing times have absolute value at least $e>0$, and signs given by
+\[
+ \begin{array}{ll}
+ +,-,+,- &\text{if }H_*(u)=a+cu,\\
+ -,+,-,+ &\text{if }H_*(u)=a+cu^2 .
+ \end{array}
+\]
+Then every fit with $b_1,b_2,b_3\geq0$ has error at least $e$.
+\end{prop}
+
+\begin{proof}
+Suppose $Y$ has smaller error and write $H(u)=b_1+b_2u+b_3u^2$. Then $d=\log(Y/Y_*)$ has the opposite signs at these times and satisfies
+\[
+ d'+A(t)d=(H_*-H)(u(t)),\qquad
+ A(t)=\frac{H(ue^{2d/5})-H(u)}{d},
+\]
+with the continuous value at $d=0$. Multiplying by the positive integrating factor, we see that $H_*-H$ must take signs $+,-,+$ in the first case, once in each successive interval. This is impossible for a concave quadratic. In the second case the signs must be $-,+,-$. But $H_*-H$ is then either convex or decreasing on the positive axis, since its linear coefficient is $-b_2\leq0$.
+\end{proof}
+
+For each of these forms we can search in $a$ by balancing the largest and smallest signed triple gaps after the change of time. We check the resulting curves directly. The smallest absolute residual at the $4$ ages used in Proposition \ref{fourcounts} and the maximum over the whole window agree to the digits shown.
+\begin{center}
+\begin{tabular}{ccccc}
+\toprule
+Start (s)& $H_*(u)$ & $a$ & $c$ & $E$\\
+\midrule
+$2.0$ & $a+cu$ & $0.414750$ & $0.017075$ & $0.101036$\\
+$2.5$ or $3.0$ & $a+cu^2$ & $0.408418$ & $0.010453$ & $0.100754$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The $4$ ages are $2.210$, $2.710$, $3.721$, $4.050$ s in the first row and $3.414$, $3.721$, $4.050$, $4.971$ s in the second. The very small gain over an exponential gives little reason to infer a particular order of loss from the late data.
+
+These comparisons of ages keep the fitted decay curves fixed. If the rates are to be fitted anew from the sound data, 2 ages need no longer discriminate the models. In particular one can fit an arbitrary drop between 2 ages by adjusting the scale and the rate of an exponential. In the next section we consider a test with unknown rates.
+
+\section{Can one hear an intermediate molecule?}\label{mol}
+
+Two atoms form a short-lived molecule. It can dissociate, or meet a third atom and leave the trap with it. When a third atom is easy to find, pair formation limits the rate. Can we distinguish this from independent $2$- and $3$-body losses?
+
+In the classical Lindemann-Hinshelwood mechanism the steady state of an activated molecule leads to a rate proportional to $n^2/(1+Bn)$ in a single gas. Here removal itself requires another atom, giving an extra power of $n$. Comparing successive half-lives is also classical. See Atkins and de Paula \cite{AP}, Chapters 10 and 11.
+
+Lecomte et al.\ \cite{Le} discussed the two limiting orders of loss in a study of resonances in thermal dysprosium. We take their rate equations, Appendix A, (A1), writing $n$ for the free atom density and $m_*$ for the density of intermediate molecules. With $k,\gamma,\kappa>0$ the equations are
+\[
+ \dot n=-2kn^2+2\gamma m_*-\kappa n m_*,\qquad
+ \dot m_*=kn^2-(\gamma+\kappa n)m_* .
+\]
+Thus the total density of atoms still present, $q=n+2m_*$, satisfies $\dot q=-3\kappa n m_*$. We ask how to test such a mechanism after thulium condensation, without assuming the resonances are the same in both gases.
+
+Setting $\dot m_*$ equal to zero gives $m_*=F(n)$. The corresponding loss law is
+\[
+ F(n)=\frac{kn^2}{\gamma+\kappa n},\qquad
+ L_s(n)=3\kappa nF(n)=\frac{An^3}{1+Bn},\qquad
+ A=\frac{3k\kappa}{\gamma},\quad B=\frac{\kappa}{\gamma}.
+\]
+We justify this substitution in a regime of slow pair formation.
+
+\begin{prop}\label{dimerlimit}
+Replace $k$ in the rate equations by $\varepsilon k$, leaving $F,L_s$ as above. Take $n(0)=n_0>0$ fixed and $0\leq m_*(0)=O(\varepsilon)$. Let $u'=-L_s(u)$ with $u(0)=n_0$. For fixed $T>0$,
+\[
+ \begin{split}
+ m_*(t)&=\varepsilon F(n(t))+O(\varepsilon^2+\varepsilon e^{-\gamma t}),\\
+ |n(t)-u(\varepsilon t)|+|q(t)-u(\varepsilon t)|&=O(\varepsilon)
+ \end{split}
+\]
+uniformly for $0\leq t\leq T/\varepsilon$. In slow time $\tau=\varepsilon t$, the first passage times of $n$ and $q$ through any fixed level strictly between $u(T)$ and $n_0$ differ from that of $u$ by $O(\varepsilon)$.
+\end{prop}
+
+\begin{proof}
+Both densities stay in $[0,\infty)$ by the equations on the axes. Since $q$ decreases, they stay bounded. Integrating $\dot m_*+\gamma m_*\leq \varepsilon kq(0)^2$ gives $m_*=O(\varepsilon)$, hence $\dot n=O(\varepsilon)$. Put $z=m_*-\varepsilon F(n)$. We have
+\[
+ \dot z+(\gamma+\kappa n)z=-\varepsilon F'(n)\dot n,\qquad
+ |z(t)|\leq |z(0)|e^{-\gamma t}
+      +C\varepsilon^2\int_0^t e^{-\gamma(t-s)}\,ds .
+\]
+In particular $\dot q=-\varepsilon L_s(n)-3\kappa n z$. Replacing $n$ by $q$ in the first term costs $O(\varepsilon^2)$, by the bound on $m_*$. The integral of the absolute error up to $T/\varepsilon$ is $O(\varepsilon)$, including the initial transient. Gronwall's inequality with Lipschitz constant $\varepsilon\sup|L_s'|$ on the bounded density range gives the result for $q$, hence for $n$. Finally $-u'$ is bounded below by a positive constant on $[0,T]$. The uniform error bound therefore confines each crossing to an interval of length $O(\varepsilon)$ around the corresponding crossing of $u$. Continuity gives existence.
+\end{proof}
+
+\subsection*{Three waiting times}
+
+Compare $L_s$ with $L_m(n)=\sum_{j=1}^3K_j n^j$, where the $K_j$ are such that $K_j\geq 0$ and at least one is positive. One might try to measure the local order $p=nL'/L$. In the mixture write $w_j=K_jn^j/L_m(n)$. Then
+\[
+ p_m=\sum_j jw_j,\qquad
+ \frac{dp_m}{d\log n}=\sum_j w_j(j-p_m)^2,\qquad
+ p_s=3-\frac{Bn}{1+Bn},\qquad
+ \frac{dp_s}{d\log n}=-\frac{Bn}{(1+Bn)^2}.
+\]
+In particular the two orders can both equal $5/2$ at the starting density, and then move in opposite directions. Measuring these derivatives during the decay looks difficult. We can replace the derivatives by three waiting times.
+
+Write $h$ for the density in a box or the central density in the quasistatic Thomas-Fermi trap of Section \ref{trap}. In both cases we assume the atomic speed relation
+\[
+ D=c_\parallel^2-c_\perp^2=\beta h
+\]
+with $\beta$ constant and positive. In particular we neglect any direct contribution of the intermediate molecules to sound. The rate equations alone do not imply this acoustic assumption.
+
+\begin{thm}\label{moleculewait}
+Assume there is no additional one-body background in $L_s$. Fix $r>1$. Record the $4$ times $t_i$ at which $D=D_0/r^i$, for $i=0,1,2,3$, and set $\Delta_i=t_i-t_{i-1}$ for $i=1,2,3$. In the box and in the trap we have
+\[
+ \begin{array}{ll}
+ \Delta_2^2>\Delta_1\Delta_3 &\text{for $L_m$ with at least two positive coefficients},\\
+ \Delta_2^2<\Delta_1\Delta_3 &\text{for the reduced law $L_s$},\\
+ \Delta_2^2=\Delta_1\Delta_3 &\text{for a pure power $K_j n^j$}.
+ \end{array}
+\]
+In the last case the waiting times form a geometric progression of ratio $r^{j-1}$. In the trap the same test uses atom counts $N_0/r^{5i/2}$.
+\end{thm}
+
+\begin{proof}
+Put $x=\log(h_0/h)$, $l=\log r$ and $f(x)=dt/dx$. We have
+\[
+ \Delta_i=\int_{(i-1)l}^{il} f(x)\,dx,\qquad
+ \frac{\Delta_{i+1}}{\Delta_i}
+ =\frac{\displaystyle\int_{(i-1)l}^{il}
+         \frac{f(x+l)}{f(x)} f(x)\,dx}
+        {\displaystyle\int_{(i-1)l}^{il}f(x)\,dx}.
+\]
+If $\log f$ is strictly concave, the function being averaged decreases strictly. Thus the second ratio is smaller than the first. Strict convexity gives the reverse inequality.
+
+For the mixture, $1/f=-\dot h/h$ is a sum $\sum_j b_j e^{-(j-1)x}$. In the box $b_j=K_jh_0^{j-1}$. In the trap the averaging of each power multiplies its coefficient by a positive constant. The second derivative of $\log f$ is minus the variance of $j-1$ with weights proportional to the terms of this sum. This proves the first assertion. A single term gives the stated geometric progression by translation of the integral.
+
+For the sequential law in the box we obtain
+\[
+ f(x)=\frac{e^{2x}+Bh_0 e^x}{Ah_0^2}.
+\]
+Here it is $f$ itself which is a sum of exponentials. The variance of the two exponents therefore occurs with a positive sign, as required.
+
+In the trap one must average the local loss before taking a reciprocal. Write $s$ for the density divided by $h$. The volume element is proportional to $\sqrt{1-s}\,ds$ in the parabolic ellipsoid, and $N/N_0=(h/h_0)^{5/2}$. Consequently
+\[
+ \frac1f=-\frac{\dot h}h
+ =\frac{2\int_0^1 L_s(hs)\sqrt{1-s}\,ds}
+ {5h\int_0^1s\sqrt{1-s}\,ds}
+ =\frac{3A}2 h^2\int_0^1\frac{s^3\sqrt{1-s}}{1+Bhs}\,ds .
+\]
+It follows by differentiation that
+\[
+ \frac{d\log f}{dx}=2-\mathbb E_h\left[\frac{Bv}{1+Bv}\right],
+ \qquad v=hs ,
+\]
+where the probability density of $v$ is proportional to $v^3\sqrt{1-v/h}/(1+Bv)$ on $(0,h)$. The expectation increases strictly with $h$. Indeed, for $h_2>h_1$, on the common interval the ratio of the two densities is a positive constant times
+\[
+ \sqrt{\frac{1-v/h_2}{1-v/h_1}} .
+\]
+This ratio is strictly increasing. Weighting by it increases the mean of the increasing function $Bv/(1+Bv)$, since the covariance of two strictly increasing functions is positive. The additional mass on $(h_1,h_2)$ increases the mean further. As $x$ increases, $h$ decreases, so $\log f$ is strictly convex. The formula for $N$ gives the last assertion.
+\end{proof}
+
+For the original two rate equations in a box the strict sequential inequality persists for sufficiently small $\varepsilon$, at fixed $r$ and fixed positive parameters. Indeed choose $T$ so the limiting solution passes the last threshold before $T$. Proposition \ref{dimerlimit} gives convergence of all the waiting times in slow time, and changing the time unit preserves the sign. This argument concerns uniform kinetics. For the trap we assumed the reduced law locally.
+
+Why take three waiting times? Already in a box the first 2 can agree exactly for the two mechanisms when the rates are unknown. For $L_s$ we have
+\[
+ \Delta_i=a r^{2(i-1)}+b r^{i-1},\qquad
+ a=\frac{r^2-1}{2Ah_0^2},\qquad b=\frac{B(r-1)}{Ah_0}.
+\]
+Thus $\Delta_2/\Delta_1$ lies strictly between $r$ and $r^2$. For the mixture of powers $2$ and $3$, varying the relative weight continuously from one pure power to the other gives every intermediate ratio. Multiplying both rates by a common factor then matches $\Delta_1$. The third waiting time separates the two laws. For the sequential law it must even satisfy
+\[
+ \Delta_3=(r+r^2)\Delta_2-r^3\Delta_1 .
+\]
+This identity is specific to the box.
+
+Let us quantify the accuracy needed. Suppose the four recorded times are in increasing order and may each be in error by at most $\delta$. Each duration may then change by at most $2\delta$. For unequal products the sign test is guaranteed to survive if
+\[
+ \delta<\delta_*=
+ \frac{|\Delta_2^2-\Delta_1\Delta_3|}
+ {2(2\Delta_2+\Delta_1+\Delta_3)} .
+\]
+Indeed, for a positive difference lower the middle duration by $2\delta$ and raise both outer ones by $2\delta$. For a negative difference reverse the changes. The quadratic terms cancel, giving the bound above. The durations being lowered stay positive up to equality, as follows directly from the formula. These adverse changes occur simultaneously by alternating the signs of the four timing errors. Thus the bound is sharp for independent bounded errors at all four times.
+
+For example, take $h_0=1$ in a box and use units in which the initial fractional loss rate is $1$. Take $L_m(h)=(h^2+h^3)/2$ and $L_s(h)=2h^3/(1+h)$. Even the initial orders agree. With $z=1/h$ we integrate $2z/(1+z)$ and $(1+z)/2$ respectively from $r^{i-1}$ to $r^i$ to obtain the following table, with times rounded to the nearest digit shown.
+\begin{center}
+\begin{tabular}{clccccc}
+\toprule
+$r$ & Law & $\Delta_1$ & $\Delta_2$ & $\Delta_3$ &
+ $\Delta_2^2/(\Delta_1\Delta_3)$ & $\delta_*$\\
+\midrule
+$1.5$ & Mixture & $0.5537$ & $0.9753$ & $1.6555$ & $1.0376$ & $0.004145$\\
+$1.5$ & Sequential & $0.5625$ & $1.0781$ & $2.1445$ & $0.9636$ & $0.004518$\\
+$2$ & Mixture & $1.1891$ & $2.9783$ & $6.8244$ & $1.0931$ & $0.027052$\\
+$2$ & Sequential & $1.2500$ & $4.0000$ & $14.0000$ & $0.9143$ & $0.032258$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Increasing $r$ here makes the timing less demanding, but the last threshold for $r=2$ requires the density to fall by a factor of $8$. In a Thomas-Fermi trap the corresponding factor in atom number would be about $181$. Also the timestamp errors must include the uncertainty in locating the levels from the measured speeds. The dots on an evaporation curve such as Figure 4(d) of \cite{K} supply no such guarantee.
+
+The sign distinguishes the two specified laws at fixed parameters. Other mechanisms, including changing rate coefficients or feeding from a thermal cloud, could give the same sign. Even a perfect measurement of $L_s$ would determine only $A,B$ and leave the common scale of $\gamma,\kappa$ unknown. Establishing the presence of a molecular state would require independent evidence.
+
+\subsection*{Returning to the decay curve}
+
+We can now return to the $25$ readings of Section \ref{decaydata}. Could replacing a pure power by the reduced molecular law account for their nearly exponential trend? In a closed trap write
+\[
+ -Y'/Y=H(Y)=b+W(Y)>0,\qquad b\geq 0,\qquad p=2/5 .
+\]
+For the mixture of Section \ref{decaydata}, $W(Y)/Y^p=b_2+b_3Y^p$ increases or stays constant. The same monotonicity holds for the sequential contribution. Indeed $h$ is proportional to $Y^p$ and, after division by $h$, the integral for the fractional rate in Theorem \ref{moleculewait} involves $h/(1+Bhs)$, increasing in $h$. We allow sums of such contributions.
+
+\begin{thm}\label{fraction}
+Suppose $W\geq0$ and $W(Y)/Y^p$ is increasing in the weak sense. Let $F\in[0,1]$ bound the share $b/H(Y)$ at the last observation. For $s<t<u$ in the window, put $w=(t-s)/(u-s)$ and $z=(Y(u)/Y(s))^p$. Then
+\[
+ Y(t)\leq Y(u)\left(1+\frac{(1-F+Fz)^{1-w}-1}{F}\right)^{-1/p},
+\]
+with the continuous interpretation at $F=0$. Equality holds for $W(Y)=cY^p$ if $b/H(Y(u))=F$.
+\end{thm}
+
+\begin{proof}
+The share increases with time, so $b\leq F H(Y(u))$. Put $Q=(Y(u)/Y)^p\leq1$. Then $Q'=p QH(Y)$. As a function of $Q$, the product $QW(Y)$ decreases weakly and is at least $W(Y(u))$. Consequently
+\[
+ \frac{QH(Y)}{1-F+FQ}=\frac{bQ+QW(Y)}{1-F+FQ}
+\]
+decreases weakly, since $b(1-F)\leq F W(Y(u))$. Thus $\log(1-F+FQ)/F$ is concave in time, with limiting expression $Q-1$ at $F=0$. Comparison with its chord proves the claim. In the stated equality case the quotient is constant.
+\end{proof}
+
+For $F=0$ we recover the bound with $p=2/5$. Hence the sequential law alone must incur a maximum logarithmic error of at least $0.15566$ on these readings. For general $F$ the new upper bound is homogeneous of degree one and increasing in both endpoint counts for decreasing data. Indeed, writing $q=1+((1-F+Fz)^{1-w}-1)/F$, we have $0<zq'(z)<q(z)$ for $0<z\leq1$ by concavity and $q(0)\geq0$. The bound increases with $F$ by concavity of $x^{1-w}$.
+
+We can therefore repeat the triple test of Proposition \ref{powererror}, using triples with decreasing outer readings. The smallest possible final share for a prescribed error is given below. Each bound is attained to the precision shown by $H(Y)=b+cY^{2/5}$, with $Y$ in thousands and time in seconds.
+\begin{center}
+\begin{tabular}{ccccc}
+\toprule
+Allowed error&Final share&First time of triple (s)&$b$&$c$\\
+\midrule
+$0.115$&$0.8882$&$1.991$&$0.37471$&$0.03036$\\
+$0.120$&$0.7584$&$1.991$&$0.30835$&$0.06311$\\
+$0.130$&$0.5498$&$1.571$&$0.21059$&$0.11035$\\
+$0.140$&$0.3530$&$1.571$&$0.12814$&$0.14964$\\
+$0.150$&$0.1345$&$1.571$&$0.04623$&$0.18879$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The other 2 times are $2.710$ and $4.971$ s. We solve for $F$ by making the triple bound equal to the allowed error. Raising the outer readings by the corresponding factor fixes the equality curve, which we check against all $25$ readings, including those before the triple. The code in \texttt{fraction.py} performs both checks. The share concerns the fractional rate at the last instant. It gives no direct estimate of the fraction of atoms lost by this mechanism over the run. The errors in the first column are chosen tolerances for the model comparison. Experimental error bars would be needed for a statistical interpretation.
+
+\section{An unknown one-body loss}\label{background}
+
+Suppose that the gas would slowly disappear even if we could switch off the molecular process. A natural first step is to add the same one-body loss to both models. This can change the answer to our test. We first see how the sign can be reversed, then give a way of doing the experiment in the presence of the extra loss.
+
+Write $H(h)=-\dot h/h$ for the fractional rate of decrease of the density in a box, or of the central density in the trap of Section \ref{trap}. In these units the constant contribution is $\Gamma=K_1$ in a box and $\Gamma=2K_1/5$ in a trap. The one-body rate inferred from counts has to be converted accordingly.
+
+In a box consider the sequential law with background,
+\[
+ H(h)=\Gamma+m(h),\qquad m(h)=\frac{Ah^2}{1+Bh},\qquad A,B>0.
+\]
+Put $x=\log(h_0/h)$, $z=Bh$, $a=m/H$ and $f(x)=dt/dx=1/H$. The logarithmic slope of $m$ in $h$ is $(2+z)/(1+z)$. Differentiating once more gives
+\[
+ (\log f)''(x)=\frac{a}{(1+z)^2}
+       \left[z-(1-a)(2+z)^2\right].
+\]
+Strict positivity of this second derivative is equivalent to
+\[
+ m(h)>\Gamma\left(\frac{(2+z)^2}{z}-1\right)
+       =\Gamma\left(3+z+\frac4z\right)\geq7\Gamma .
+\]
+This is also the local test for closely spaced levels. Indeed for $l=\log r$ the second difference of the logarithms of $3$ successive waits is $l^2(\log f)''(0)+O(l^3)$, by Taylor expansion of the interval averages. If $m(h_0)\leq7\Gamma$ with $\Gamma>0$, then $\log f$ is strictly concave after launch. The uncorrected rule gives the sign of a mixture for \emph{every} $r>1$.
+
+For example, $m(h_0)=0.4\,\mathrm{s}^{-1}$ would require a background lifetime above $17.5$ s just to pass the necessary test. For $r=2$, varying $Bh_0$ numerically, the smallest sign reversal we found was near $m(h_0)/\Gamma=29.5$, at $Bh_0\simeq8.63$. This corresponds to about $74$ s at the same initial molecular rate. This second threshold is numerical. Neither lifetime is a measurement on thulium.
+
+\subsection*{Fitting three intervals}
+
+We would like a test which works for an arbitrarily large constant background. For this purpose allow any $4$ prescribed levels
+\[
+ h_0>h_1>h_2>h_3>0,\qquad
+ I_i=[h_i,h_{i-1}],\qquad
+ \Delta_i=\int_{I_i}\frac{dh}{hH(h)} .
+\]
+Our idea is to infer a one-body rate by fitting the independent model, even when the data come from the sequential model. The inferred rate can be negative. We will use the direction in which it moves as the gas decays.
+
+\begin{thm}\label{interpolate}
+For every $3$ positive times $\Delta_i$ there is exactly one polynomial $P$ of degree at most $2$, strictly positive on $[h_3,h_0]$, such that
+\[
+ \int_{I_i}\frac{dh}{hP(h)}=\Delta_i,\qquad i=1,2,3 .
+\]
+Its coefficients depend smoothly on the times. The constant term $C=P(0)$ is strictly decreasing in $\Delta_1,\Delta_3$ and strictly increasing in $\Delta_2$.
+\end{thm}
+
+\begin{proof}
+Theorem \ref{crossings} proves uniqueness and local invertibility. It remains to check that the image is closed in the positive octant, since it is open and nonempty.
+
+Take a sequence of fitted polynomials for which the times converge to positive finite limits. If the coefficient norms tend to infinity along a subsequence, divide by these norms and pass to a limit. The limit polynomial $Q$ has norm one and is $\geq0$ throughout the window. It must vanish somewhere in each $I_i$, since on any interval where $Q>0$ the original times would tend to zero. A zero in the middle interval, even at either endpoint, is interior to the whole window and must be double. No such quadratic can also vanish in both outer intervals. This proves boundedness.
+
+Take a convergent subsequence of coefficients. If the limiting polynomial vanishes anywhere in the window, the reciprocal integral diverges on at least one of the intervals, including for a simple zero at an outer endpoint. Fatou's lemma excludes this. The limit is therefore admissible and realizes the limiting times.
+
+For the last assertion vary just one time $\Delta_i$. The derivative $W=\partial P/\partial\Delta_i$ satisfies
+\[
+ \int_{I_j}\frac{W(h)}{hP(h)^2}\,dh=-\delta_{ij}.
+\]
+It has one simple root in each of the other $2$ intervals and is negative on the interior of $I_i$. Continuing to $h=0$ gives the respective signs $-,+,-$.
+\end{proof}
+
+We stress that positivity is imposed only on the observed density interval. Requiring all coefficients to be positive would destroy the existence assertion. We can now compare the following families of fractional rates,
+\[
+ H_m(h)=\Gamma+ah+bh^2,\qquad
+ H_s(h)=\Gamma+\int\frac{h^2}{1+zh}\,d\nu(z) .
+\]
+Here $\Gamma,a,b\geq0$ and $\nu$ is a finite positive measure of bounded support in $[0,\infty)$ with positive mass on $(0,\infty)$. We require $H_m>0$. A point mass at $B$ gives the box law. In the trap take the image of $(3A/2)s^3\sqrt{1-s}\,ds$ on $[0,1]$ under $s\mapsto Bs$, by Theorem \ref{moleculewait}. We can even have several intermediate channels.
+
+\begin{thm}\label{shift}
+For $3$ successive waits write $C_1$ for the constant term given by Theorem \ref{interpolate}. If a fourth wait down to $h_4>0$ is observed, write $C_2$ for the same construction on the last $3$ waits. Then
+\[
+ \begin{array}{ll}
+ H_m:& C_1=C_2=\Gamma,\\
+ H_s:& C_1<C_2<\Gamma .
+ \end{array}
+\]
+Thus $3$ waits distinguish the families for known $\Gamma$, and $4$ suffice for unknown $\Gamma$. The numbers of waits cannot in general be reduced.
+\end{thm}
+
+\begin{proof}
+The first line follows from uniqueness. In the second case
+\[
+ H_s'''(h)=-6\int\frac{z}{(1+zh)^4}\,d\nu(z)<0 .
+\]
+Let $P$ be the fitted quadratic on the first $3$ intervals. The equality of times gives
+\[
+ \int_{I_i}\frac{P-H_s}{hPH_s}\,dh=0 .
+\]
+Hence $P-H_s$ has a root $\rho_i$ in the interior of each interval. These are all the roots by Rolle's theorem. The quadratic interpolation remainder gives
+\[
+ H_s(h)-P(h)=\frac{H_s'''(\theta)}{6}
+                  (h-\rho_1)(h-\rho_2)(h-\rho_3)
+\]
+for some $\theta$ between the smallest and largest of the $4$ arguments. In particular $P(0)<H_s(0)=\Gamma$. This also applies to the second triple.
+
+Let $Q$ be its fitted polynomial. On the common intervals $I_2,I_3$, $Q-P$ has a zero in each interior by the same integral comparison. At $\rho_1$ we have $Q(\rho_1)>H_s(\rho_1)=P(\rho_1)$ by the remainder formula for $Q$. Thus $Q-P$ is a quadratic positive to the right of both roots. It is also positive at zero, proving the strict increase.
+
+For minimality with unknown background take $H_s=\Gamma+Ah^2/(1+Bh)$ with $\Gamma,A>0$. For any prescribed first $3$ intervals and sufficiently small $B>0$, the fitted polynomial $P$ has positive coefficients. Indeed as $B\to0$ its coefficients tend to $(\Gamma,0,A)$ by smooth dependence. Write $P=c_0+c_1h+c_2h^2$. Multiplication by $1+Bh$ gives the identity
+\[
+ (1+Bh)(P-\Gamma)-Ah^2=Bc_2\prod_{i=1}^3(h-\rho_i).
+\]
+Thus $c_1=Bc_2\sum_{i<j}\rho_i\rho_j+B(\Gamma-c_0)>0$. The independent law with background $c_0$ reproduces all $3$ waits exactly.
+
+For known $\Gamma$, fit just $2$ intervals with $P=\Gamma+ah+bh^2$. At $B=0$ take $a=0,b=A$. The Jacobian in $a,b$ is invertible, since a variation divided by $h$ is linear and would need a root in each interval. Hence the fit persists for small $B>0$ with $b>0$. Now $(1+Bh)(P-\Gamma)-Ah^2$ has roots $0,\rho_1,\rho_2$ and leading coefficient $Bb$. Comparing the linear terms gives $a=Bb\rho_1\rho_2>0$.
+
+The same minimality holds in the trap. Indeed the fit at $B=0$ again has a strictly positive quadratic coefficient, and persists for small $B$ by the same Jacobian arguments. At the resulting $3$ interpolation nodes, the quadratic interpolant of the integral is the integral of the individual interpolants. For the known background use $0$ and the $2$ positive nodes. For each integrand $h^2/(1+zh)$ with $z>0$, the leading coefficient is $1/\prod_i(1+z\rho_i)>0$, by evaluating the cleared identity at $-1/z$. The linear coefficient is then positive by the same comparison of coefficients. Integration preserves the signs, and the constant term in the unknown case stays positive by continuity at $B=0$ for $\Gamma>0$.
+\end{proof}
+
+Only ratios of the levels are needed. A rescaling of $h$ changes the linear and quadratic coefficients of the fits but leaves both constant terms fixed. Thus we can work with $D$ or, under the trap hypothesis, with the $2/5$ power of the count. The theorem concerns exact observations within the stated families. If the background varies during the run, the comparison no longer applies.
+
+\subsection*{Errors in the crossing times}
+
+How accurately must we locate the crossings? Write $t_i$ for the crossing times. At fixed levels the signs of the derivatives of $\Gamma-C_1$ in the $3$ waits are $+,-,+$, and those of $C_2-C_1$ in the $4$ waits are $+,-,+,-$. This follows directly from Theorem \ref{interpolate}. Thus if each $t_i$ can move by at most $\delta$, with $2\delta<\min_i\Delta_i$, the exact minimum of either contrast occurs for
+\[
+ t_i\longmapsto t_i+(-1)^i\delta,\qquad
+ \Delta_i\longmapsto\Delta_i+2(-1)^i\delta .
+\]
+The maximum uses the opposite signs. For an independently calibrated interval of backgrounds use its lower endpoint in the first minimum. These bounds incorporate errors in the times at which fixed levels are crossed. They do not account for a systematic change of density calibration during the run.
+
+For a numerical example normalize $h_0=1$, set $B=0.5$ and choose $A$ so that $H_s(1)-\Gamma=0.3\,\mathrm{s}^{-1}$ in each geometry. Take $\Gamma=1/6.4$ in inverse seconds for the density in both cases. This is a synthetic comparison at equal fractional rates. In particular the corresponding one-body coefficient for the trapped \emph{count} is $5\Gamma/2$.
+
+In the table $S=1-\Delta_1\Delta_3/\Delta_2^2$ is the uncorrected statistic, $C_1,C_2$ are in inverse seconds, and $\delta_3,\delta_4$ are the critical timestamp errors in milliseconds at which the respective minima first reach zero.
+\begin{center}
+\begin{tabular}{lrrrrrr}
+\toprule
+Geometry&$r$&$S$&$C_1$&$C_2$&$\delta_3$&$\delta_4$\\
+\midrule
+Box&1.2&0.0205&0.11905&0.13140&0.468&0.090\\
+Box&1.5&0.1038&0.13930&0.14981&3.872&1.478\\
+Box&2&0.2263&0.15038&0.15523&9.607&4.717\\
+Trap&1.2&0.0230&0.12600&0.13662&0.388&0.079\\
+Trap&1.5&0.1111&0.14308&0.15148&3.080&1.208\\
+Trap&2&0.2326&0.15186&0.15552&7.320&3.621\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For instance the $4$ waits in the box at $r=2$ are $2.15549$, $3.37070$, $4.07825$, $4.33581$ s. The independent model fitted to the first $3$ has
+\[
+ P(h)\simeq0.15038+0.06176h+0.25511h^2 .
+\]
+It predicts $4.38471$ s for the last wait, a discrepancy of about $49$ ms. Errors in the earlier times matter too, reducing the allowed error per timestamp to about $4.7$ ms. We obtained the table by quadrature in $\log h$, Newton iteration with positivity checked on the whole fitting interval, and bisection with interpolation for the critical errors.
+
+All $6$ entries of $S$ have the misleading sign, while the new inequalities hold throughout. The increased tolerance at larger $r$ comes at a cost. In the trapped example $4$ halvings of the central density would divide the atom number by $1024$. One would need to check the profile long before reaching that point. The freedom to use unequal levels may be particularly useful here.
+
+There is another reason to avoid waiting too long. As we move the window towards low densities the fitted background approaches the true one. To see the rate of convergence, let $\rho_1,\rho_2,\rho_3$ be the interpolation densities in the proof of Theorem \ref{shift}. For the sequential model the fitted constant term satisfies
+\[
+ \Gamma-C_1
+ =\rho_1\rho_2\rho_3\int\frac{z\,d\nu(z)}
+ {(1+z\rho_1)(1+z\rho_2)(1+z\rho_3)} .
+\]
+Indeed the quadratic interpolant at these fixed nodes depends linearly on the function being interpolated. For the single function $h^2/(1+zh)$, subtract the interpolant and multiply by $1+zh$. The result vanishes at the $3$ nodes, and evaluation at $-1/z$ fixes the leading coefficient for $z>0$. Putting $h=0$ gives the formula, with zero contribution at $z=0$. In particular
+\[
+ h_1h_2h_3\int\frac{z\,d\nu(z)}{(1+zh_0)^3}\leq\Gamma-C_1\leq h_0h_1h_2\int z\,d\nu(z).
+\]
+Indeed $h_i<\rho_i<h_{i-1}$ for $i=1,2,3$. For $h_i=h_0/r^i$ with fixed $r>1$ the two integrals tend to the same positive first moment as $h_0\to0$. Thus the difference is of order $h_0^3$. For instance, starting a run at half the density reduces the upper bound by a factor of $8$. The inferred rate can be quite accurate just when it becomes difficult to tell which law produced it.
+
+Consider $9$ consecutive waits in the box with the parameters above and $r=1.5$. We use waits $j,j+1,j+2$ to calculate $S_j$ and $C_j$, moving the window one step at a time. We repeat the calculation after switching off the background. The horizontal axis in both graphs records the first wait in each group of $3$.
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[width=.48\textwidth,height=5.8cm,xmin=.7,xmax=7.25,ymin=-.04,ymax=.12,
+xtick={1,2,3,4,5,6,7},ytick={-.03,0,.03,.06,.09,.12},yticklabels={$-0.03$,0,0.03,0.06,0.09,0.12},
+xlabel={First wait $j$},ylabel={$S_j$},axis lines=left,tick align=outside,
+tick label style={font=\small},label style={font=\small}]
+\addplot[black!55,densely dotted] coordinates {(.7,0) (7.25,0)};
+\addplot[blue!74!black,thick,mark=*,mark size=1.5pt] coordinates {(1,-0.02770083) (2,-0.02135991) (3,-0.01578878) (4,-0.01131074) (5,-0.00792253) (6,-0.00546239) (7,-0.00372537)};
+\addplot[orange!80!black,thick,dashed,mark=square*,mark size=1.6pt] coordinates {(1,0.10376036) (2,0.09039200) (3,0.06273740) (4,0.03665580) (5,0.01909470) (6,0.00928552) (7,0.00434359)};
+\end{axis}
+\end{tikzpicture}\hfill
+\begin{tikzpicture}
+\begin{axis}[width=.48\textwidth,height=5.8cm,xmin=.7,xmax=7.25,ymin=-18,ymax=1,
+xtick={1,2,3,4,5,6,7},ytick={-16,-12,-8,-4,0},
+xlabel={First wait $j$},ylabel={$10^3(C_j-\Gamma)$ in $\mathrm{s}^{-1}$},axis lines=left,tick align=outside,
+tick label style={font=\small},label style={font=\small}]
+\addplot[black!55,densely dotted] coordinates {(.7,0) (7.25,0)};
+\addplot[blue!74!black,thick,mark=*,mark size=1.5pt] coordinates {(1,-15.83720) (2,-5.86034) (3,-2.03498) (4,-.67380) (5,-.21555) (6,-.06730) (7,-.02066)};
+\addplot[orange!80!black,thick,dashed,mark=square*,mark size=1.6pt] coordinates {(1,-16.95340) (2,-6.43837) (3,-2.28626) (4,-.76951) (5,-.24883) (6,-.07821) (7,-.02411)};
+\end{axis}
+\end{tikzpicture}
+
+{\small The circles use $\Gamma=0$, the squares $\Gamma=0.15625\,\mathrm{s}^{-1}$. On the left the sign reverses. On the right both fitted rates increase towards their respective backgrounds.}
+\end{center}
+
+Finally, how much density variation is available in Figure 4(d) of Kumpilov et al.\ \cite{K}? The first and last of our $25$ readings differ by a factor $4.52$. With $4$ equal logarithmic steps in a Thomas-Fermi trap this gives only $r=4.52^{1/10}\simeq1.163$. Repeat our synthetic trapped example with this range, now assigning $1/6.4$ to the one-body rate of the count as in Section \ref{decaydata}, so that $\Gamma=0.0625\,\mathrm{s}^{-1}$. We find waits of $0.464$, $0.572$, $0.698$, $0.841$ s. The tolerances are about $412$ and $74$ microseconds for the known and unknown backgrounds respectively.
+
+Only the range of counts was taken from the graph for this example. We have no crossing times of remotely this precision for that experiment. The example explains why an independent determination of the background in the same trap, and control of the initial density from run to run, would be especially useful.
+
+\section{Sound speeds from the shape of the cloud}\label{shape}
+
+Can we find the speed of sound without sending a pulse through the gas? A photograph along $y$ gives us $2$ radii, $R_x,R_z$. The forces on the atoms depend on all $3$. We will see that in the geometry of interest the equilibrium equations supply the missing radius.
+
+We return to the lossless Thomas-Fermi model in a harmonic trap, with dipoles along $z$ and $a>d>0$. Write $R_i$ for the radii of the cloud, $V=R_xR_yR_z$ and $V_0=V(0)$. Throughout this section the speeds refer to the center of the initial cloud. Put
+\[
+ u=c_\perp^2,\qquad v=c_\parallel^2-c_\perp^2,\qquad
+ e=\frac da,\qquad c_*^2=\frac{gn_{\rm peak}(0)}m .
+\]
+Thus $u=(1-e)c_*^2$ and $v=3ec_*^2$. Both are positive.
+
+There is an experimental precedent for the inverse problem. Griesmaier et al.\ \cite{Gr} measured asymptotic expansion velocities in chromium for different orientations of the dipoles and compared them with hydrodynamic solutions to infer $e$ and the scattering length. Our question is one of uniqueness from a single equilibrium projection, with one unseen radius.
+
+We first recall the expansion equations of \cite{O,E,Gio}, in a form useful for the inverse problem. For $X_i=R_i^2$ put
+\[
+ \Delta(s)=\sqrt{(s+X_x)(s+X_y)(s+X_z)},\qquad
+ F=\frac V2\int_0^\infty\frac{ds}{(s+X_z)\Delta(s)} .
+\]
+The following coefficients depend only on the shape of the cloud,
+\[
+ K_i=F-R_i\partial_{R_i}F
+ =\frac{(1+2\delta_{iz})V}{2}
+ \int_0^\infty\frac{X_i\,ds}{(s+X_i)(s+X_z)\Delta(s)} .
+\]
+The integral follows by differentiation. All $3$ coefficients are positive.
+
+\begin{lem}
+In the ellipsoidal solution with trap frequencies $\omega_i$ the radii satisfy
+\[
+ \ddot R_i+\omega_i^2 R_i=\frac{2V_0}{V R_i}(u+vK_i).
+\]
+On sudden release we set the $3$ frequencies equal to zero on the left.
+\end{lem}
+
+\begin{proof}
+With $N$ atoms we have $n_{\rm peak}=15N/(8\pi V)$ and
+\[
+ n(x)=n_{\rm peak}\left(1-\sum_i x_i^2/R_i^2\right)_+,\qquad
+ w_i(x)=\dot R_i x_i/R_i .
+\]
+Here $w$ is the velocity field. Integration gives $\int n x_i^2=N R_i^2/7$ and $\int n^2=4Nn_{\rm peak}/7$. By Parseval's identity the interaction energy involves the multiplier $g(1-e+3e k_z^2/|k|^2)$. In the variables $p_i=R_i k_i$ the Fourier transform of the density is radial. Thus the average of the last angular factor is
+\[
+ \mathbb E\left[\frac{p_z^2/X_z}{\sum_i p_i^2/X_i}\right]=F ,
+\]
+where the $p_i$ may be taken to be independent standard normal variables. Indeed, writing $1/q=\frac12\int_0^\infty\exp(-sq/2)\,ds$ for the reciprocal of the denominator, the Gaussian integrations give $V/\Delta(s)$ with an extra factor $1/(s+X_z)$ from the numerator.
+
+The kinetic, trapping and interaction energies are therefore
+\[
+ T=\frac{mN}{14}\sum_i\dot R_i^2,\qquad
+ U=\frac{mN}{14}\sum_i\omega_i^2R_i^2,\qquad
+ W=\frac{2mN}{7}\frac{V_0}{V}(u+vF).
+\]
+Varying the radii in the action with Lagrangian $T-U-W$ gives the formula, since $-VR_i\partial_{R_i}(F/V)=K_i$. These variations stretch each fluid coordinate independently. The scaling solution closes under such stretches because the internal force is linear on the ellipsoid \cite{O,E,Gio}.
+\end{proof}
+
+There is a sign worth checking here. In the notation of the preprint of Giovanazzi et al.\ \cite{Gio}, with the polar axis relabelled $x$, one has $f=1-3F$ and $\kappa_1=R_y/R_x,\ \kappa_2=R_z/R_x$. From its equations (12) and (15)--(16) the factor in the force is $1-ef+e R_i\partial_{R_i}f$. The derivative terms for $x,y,z$ are respectively
+\[
+ -e(\kappa_1 f_1+\kappa_2 f_2),\qquad
+ e\kappa_1 f_1,\qquad e\kappa_2 f_2 ,
+\]
+where $f_j=\partial f/\partial\kappa_j$. These signs reverse those printed in (20)--(22) of that preprint, in agreement with the change reported in the Methods of \cite{D}.
+
+\subsection*{The hidden radius}
+
+We now take the radii at equilibrium, writing $\omega_i>0$ for the frequencies before release. At rest the equations reduce to
+\[
+ q_i=\frac{\omega_i^2 R_i^2}{2}=u+vK_i .
+\]
+The unknowns $u,v$ enter linearly, but each $K_i$ involves the missing radius. Even if we measure both $R_x$ and $R_z$ in absolute units, we still have to solve for $R_y$. It is helpful to separate this question of shape from that of the overall size of the cloud.
+
+\begin{thm}
+Suppose all $3$ trap frequencies are known. The equilibrium ratio $R_z/R_x$ determines $R_y/R_x$ and $c_\parallel/c_\perp$ uniquely. One calibrated radius then determines both speeds. The inverse is locally smooth at every physical solution.
+\end{thm}
+
+\begin{proof}
+Divide the squared radii by $R_x^2$, so that $(X_x,X_y,X_z)=(1,t,r)$ with $r$ known. In this proof $t$ is a squared aspect ratio. Put
+\[
+ A=\omega_x^2,\qquad B=\omega_y^2,\qquad D=\omega_z^2 r-A,\qquad
+ k=\frac{\sqrt{tr}}2 .
+\]
+With the new $X_i$ introduce the measure and integrals
+\[
+ d\mu=\frac{ds}{(s+r)\Delta(s)},\qquad
+ J_i=\int_0^\infty\frac{s\,d\mu}{s+X_i},\qquad
+ L=\int_0^\infty\frac{d\mu}{s+t},\qquad H=2J_x+J_y .
+\]
+Integrating the derivative of $s/((s+r)\Delta(s))$ gives
+$2\int d\mu=J_x+J_y+3J_z$. Consequently
+\[
+ K_z-K_x=kH>0,\qquad K_y-K_x=k(J_x-J_y),\qquad K_y=ktL .
+\]
+In particular $D>0$.
+
+Subtracting the $x$ equation from the other $2$ and eliminating $v$ gives a single equation
+\[
+ P(t)=Bt-A-D\,\frac{J_x-J_y}{H}=0 .
+\]
+The reconstruction formulas are
+\[
+ v=\frac{R_x^2D}{2kH},\qquad u=\frac{R_x^2t}{2}\left(B-\frac{DL}{H}\right).
+\]
+Thus the physical roots lie where $B>DL/H$. We show that this region in $(0,\infty)$ is an interval and that $P$ increases there.
+
+First, $H/L$ is the mean of
+\[
+ h_t(s)=s\left(1+2\frac{s+t}{s+1}\right)
+\]
+for the probability measure $d\mu/((s+t)L)$. This function increases strictly in $s$ and in $t$. Differentiating the mean gives the mean of $\partial_t h_t$ plus the covariance of $h_t$ with $-3/(2(s+t))$. The covariance is $\geq 0$, since for $2$ increasing functions the product of their increments has mean $\geq 0$ over $2$ independent draws. This proves that $H/L$ increases. All differentiations here are dominated on compact subintervals of $t>0$.
+
+For $0<t\leq1$ we have $J_x'<0$, and integration of the derivative of $s/((s+t)(s+r)\Delta(s))$ gives
+\[
+ -J_y'=\frac32\int_0^\infty\frac{s\,d\mu}{(s+t)^2}
+ =L-\frac12\int_0^\infty\frac{s}{s+t}
+ \left(\frac1{s+1}+\frac3{s+r}\right)d\mu<L .
+\]
+Since $J_x\leq J_y$, we obtain
+\[
+ \left(\frac{J_x-J_y}{H}\right)'
+ =\frac{3(J_x'J_y-J_xJ_y')}{H^2}
+ <\frac{3J_x L}{H^2}\leq\frac LH .
+\]
+For $t>1$ we use a different probability measure. Put
+\[
+ d\rho=\frac{s\,d\mu}{(s+t)J_y},\qquad
+ p=\frac{J_x}{J_y}=\int\frac{s+t}{s+1}\,d\rho>1 .
+\]
+Here both $(s+t)/(s+1)$ and $1/(s+t)$ decrease in $s$. Differentiating the mean as before gives
+\[
+ p'=\int\frac{d\rho}{s+1}
+ -\frac32\operatorname{Cov}_{\rho}\left(\frac{s+t}{s+1},\frac1{s+t}\right)
+ \leq\frac1{J_y}\int\frac{s}{s+1}\frac{d\mu}{s+t}<\frac L{J_y}.
+\]
+Thus we get the same bound on the other side of $1$,
+\[
+ \left(\frac{J_x-J_y}{H}\right)'
+ =\left(\frac{p-1}{2p+1}\right)'
+ =\frac{3p'}{(2p+1)^2}
+ <\frac{3L}{J_y(2p+1)^2}\leq\frac LH .
+\]
+It follows that $P'(t)>B-DL/H>0$ throughout the physical interval. There can be only one physical root, and the implicit function theorem gives smooth dependence on $r$. The formulas for $u,v$ give $c_\parallel/c_\perp=\sqrt{1+v/u}$ independently of $R_x$. Fixing the scale then gives the speeds themselves.
+\end{proof}
+
+For known $d$ the same ratio determines $a=d(1+3u/v)$. The proof also gives a convenient numerical procedure. Since $(J_x-J_y)/H<1/2$, the root is below $(A+D/2)/B$. We can search downwards from this bound, stopping when $B=DL/H$. As a check we generated $28$ synthetic equilibria, using $7$ traps and $e=0.001,0.243,0.45,0.8$. We included $3$ traps with $\omega_y<\omega_x$, $3$ with $\omega_y>\omega_x$ and one with equal transverse frequencies. Solving the scalar equation by bisection and interpolation with independent adaptive quadrature recovered the hidden radius and both speeds with relative errors below $10^{-10}$.
+
+\begin{cor}
+An exact aspect ratio curve on any open interval of free flight determines the initial speed ratio under the hypotheses of the theorem.
+\end{cor}
+
+\begin{proof}
+The integrals defining the coefficients are real analytic for positive radii, as is seen by expanding the denominators locally in convergent power series. In free flight each acceleration is positive and the conserved energy $T+W$ bounds the velocities. Thus the radii stay positive and finite at every finite time. Uniqueness of analytic continuation gives the ratio at release, to which the theorem applies.
+\end{proof}
+
+The corollary gives no stability estimate for extrapolation. In fact, if $\tau$ denotes time after release, the equilibrium equations give $\ddot R_i(0+)=\omega_i^2 R_i(0)$. By time reversal we have
+\[
+ \frac{R_z(\tau)/R_x(\tau)}{R_z(0)/R_x(0)}
+ =1+\frac{\omega_z^2-\omega_x^2}{2}\tau^2+O(\tau^4).
+\]
+Once the initial shape is divided out, the first change in the ratio tells us only about the trap. We now examine what can be learned from the available photographs.
+
+\subsection*{Two expansion experiments}
+
+Can we read the anisotropy of sound from a photograph of a freely expanding cloud? Consider the last condensate point of Davletov et al.\ \cite{D}, at $16.5$ ms. We read an aspect ratio of about $1.96$. Starting with the experimental parameters we obtain $1.97$ for this ratio and $1.40$ for the ratio of the sound speeds. Let us explain the agreement of the first $2$ numbers, and see how much of the third can be recovered from the whole curve.
+
+We use the typical condensate trap frequencies and scattering length of \cite{D} as inputs for the calculation,
+\[
+ (\nu_x,\nu_y,\nu_z)=(23\pm1,137\pm6,197\pm1)\ {\rm Hz},
+ \qquad a=(90\pm11)a_0 .
+\]
+We take the operating field of $4.04$ G, assume polarization along $z$ throughout the release and identify the observed ratio with $R_z/R_x$. The related evaporation sequence described by Tsyganok et al.\ \cite{Tsy} uses a vertical field at $-3.91$ G. This motivates our choice of axis, without establishing the field history of the expansion shots. We assume a sudden release from equilibrium, with negligible losses, thermal forces and quantum pressure during the flight.
+
+Put $e=d/a$, and measure time in ms and lengths in units of $c_*$ times $1$ ms, where $c_*^2=gn_{\rm peak}(0)/m$. In these units write $r_i$ for the radii, $\Omega_i=2\pi\nu_i/1000$ for the angular frequencies with $\nu_i$ in Hz, and $V=r_xr_yr_z$. The equations for the calculation are
+\[
+ P_i(r)=1-e+3eK_i(r),\qquad
+ \frac{\Omega_i^2 r_i(0)^2}{2}=P_i(r(0)),\qquad
+ r_i''=\frac{2V(0)P_i(r)}{V r_i},\qquad r_i'(0)=0 .
+\]
+Thus we solve for the initial shape anew each time we change $e$. The overall density has disappeared. At the central value $e=0.243$ we find, for example,
+\[
+ \frac{r_z(10)}{r_x(10)}=1.363,\qquad
+ \frac{r_z(16.5)}{r_x(16.5)}=1.972,\qquad
+ \frac{c_\parallel}{c_\perp}=\sqrt{\frac{1+2e}{1-e}}=1.401 .
+\]
+At the last time the values for $a/a_0=101,79$ are $1.956,1.991$. Changing the field axis to $x$ or $y$ at the central value of $a$, both in the trap and in flight, gives $1.731$ or $1.702$ for the same image ratio. The geometry matters considerably here.
+
+The value $1.97$ essentially reproduces the theoretical line in Figure 3(a) of Davletov et al.\ \cite{D}, using the same nominal inputs and the same sign correction. The Methods of the preprint report $a=(90\pm11)a_0$ without detailing its extraction there. If the expansion data entered that determination, comparison with those same data would be circular. We use the calculation as a check of the forward model only.
+
+We have used Fig.~3a of the preprint \cite{D} and Fig.~5d of the preprint \cite{K}. For the first curve we read the centers of the $25$ blue condensate markers. For the second we take, at each of $36$ times, the midpoint between the top and bottom of the visible group of markers. Overlapping dots prevent us from counting the repetitions reliably. These midpoints need not be the sample means. A vertical pixel on our $1191\times1684$ page images represents about $0.0083$ and $0.0086$ respectively in aspect ratio.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[width=.48\textwidth,height=5.45cm,xmin=4,xmax=17,ymin=.5,ymax=2.4,
+xtick={4,6,8,10,12,14,16},ytick={.5,1,1.5,2},
+xlabel={Time of flight (ms)},ylabel={Aspect ratio},title={Davletov et al.},
+tick label style={font=\scriptsize},label style={font=\small},title style={font=\small},
+axis lines=left,tick align=outside]
+\addplot+[no marks,teal!80!black,thick] coordinates {(4,0.6268) (4.5,0.6959) (5,0.7636) (5.5,0.8298) (6,0.8945) (6.5,0.9579) (7,1.0198) (7.5,1.0803) (8,1.1395) (8.5,1.1973) (9,1.2539) (9.5,1.3092) (10,1.3634) (10.5,1.4163) (11,1.4681) (11.5,1.5188) (12,1.5684) (12.5,1.6170) (13,1.6646) (13.5,1.7112) (14,1.7568) (14.5,1.8016) (15,1.8454) (15.5,1.8884) (16,1.9305) (16.5,1.9718)};
+\addplot+[no marks,orange!90!black,thick,dashed] coordinates {(4,0.6841) (4.5,0.7595) (5,0.8334) (5.5,0.9058) (6,0.9768) (6.5,1.0462) (7,1.1143) (7.5,1.1809) (8,1.2461) (8.5,1.3099) (9,1.3725) (9.5,1.4337) (10,1.4937) (10.5,1.5525) (11,1.6101) (11.5,1.6665) (12,1.7218) (12.5,1.7761) (13,1.8292) (13.5,1.8814) (14,1.9326) (14.5,1.9827) (15,2.0320) (15.5,2.0803) (16,2.1278) (16.5,2.1743)};
+\addplot+[only marks,mark=*,mark size=1.15pt,blue!60!black] coordinates {(4.5,0.7667) (5,0.8917) (5.5,0.9167) (6,1.0708) (6.5,1.0833) (7,1.0792) (7.5,1.2750) (8,1.3917) (8.5,1.3958) (9,1.4333) (9.5,1.5917) (10,1.5667) (10.5,1.6667) (11,1.6208) (11.5,1.6875) (12,1.8083) (12.5,1.8083) (13,1.8667) (13.5,2.0042) (14,1.9542) (14.5,1.9500) (15,1.8500) (15.5,1.8750) (16,1.9792) (16.5,1.9583)};
+\end{axis}
+\end{tikzpicture}\hfill
+\begin{tikzpicture}
+\begin{axis}[width=.48\textwidth,height=5.45cm,xmin=0,xmax=18,ymin=.35,ymax=1.9,
+xtick={0,3,6,9,12,15,18},ytick={.5,1,1.5},
+xlabel={Time of flight (ms)},ylabel={Aspect ratio},title={Kumpilov et al.},
+tick label style={font=\scriptsize},label style={font=\small},title style={font=\small},
+axis lines=left,tick align=outside]
+\addplot+[no marks,teal!80!black,thick] coordinates {(0,0.4437) (0.5,0.4698) (1,0.5364) (1.5,0.6223) (2,0.7121) (2.5,0.7982) (3,0.8775) (3.5,0.9494) (4,1.0142) (4.5,1.0725) (5,1.1251) (5.5,1.1726) (6,1.2157) (6.5,1.2548) (7,1.2906) (7.5,1.3233) (8,1.3535) (8.5,1.3812) (9,1.4069) (9.5,1.4307) (10,1.4528) (10.5,1.4734) (11,1.4927) (11.5,1.5107) (12,1.5276) (12.5,1.5435) (13,1.5585) (13.5,1.5726) (14,1.5859) (14.5,1.5986) (15,1.6105) (15.5,1.6219) (16,1.6327) (16.5,1.6429) (17,1.6527) (17.5,1.6620)};
+\addplot+[no marks,orange!90!black,thick,dashed] coordinates {(0,0.5495) (0.5,0.5644) (1,0.6052) (1.5,0.6633) (2,0.7299) (2.5,0.7990) (3,0.8668) (3.5,0.9314) (4,0.9919) (4.5,1.0481) (5,1.1001) (5.5,1.1482) (6,1.1926) (6.5,1.2336) (7,1.2716) (7.5,1.3069) (8,1.3396) (8.5,1.3701) (9,1.3985) (9.5,1.4251) (10,1.4500) (10.5,1.4733) (11,1.4953) (11.5,1.5159) (12,1.5354) (12.5,1.5538) (13,1.5712) (13.5,1.5877) (14,1.6034) (14.5,1.6182) (15,1.6324) (15.5,1.6458) (16,1.6586) (16.5,1.6709) (17,1.6826) (17.5,1.6938)};
+\addplot+[only marks,mark=*,mark size=1.15pt,blue!60!black] coordinates {(0,0.5186) (0.5,0.5657) (1,0.5914) (1.5,0.6514) (2,0.7114) (2.5,0.7886) (3,0.8357) (3.5,1.0029) (4,0.9986) (4.5,1.0543) (5,1.1014) (5.5,1.1186) (6,1.1314) (6.5,1.1957) (7,1.2471) (7.5,1.3200) (8,1.4614) (8.5,1.4100) (9,1.3929) (9.5,1.4229) (10,1.3800) (10.5,1.4486) (11,1.4829) (11.5,1.5814) (12,1.5300) (12.5,1.6371) (13,1.6543) (13.5,1.6329) (14,1.6629) (14.5,1.6243) (15,1.5771) (15.5,1.5471) (16,1.6157) (16.5,1.7186) (17,1.6286) (17.5,1.6029)};
+\end{axis}
+\end{tikzpicture}
+
+\small
+Dots give readings from \cite{D} on the left and midpoints from \cite{K} on the right. Our solid and dashed curves use $e=0.243,0.626$ on the left and $e=0.15,0.40$ on the right. The frequencies are fixed on the left and fitted on the right.
+\end{center}
+
+The agreement at the last point hides a difficulty. At $10$ ms we read $1.57$, well above the calculated $1.36$. The authors of \cite{D} point out the difficulties with diffraction and resolution at early times. We can check how much these times matter by repeating the inversion with successively shorter portions of the curve.
+
+For each choice of starting time we keep all points up to $16.5$ ms. We fit $e$ in $[0,0.90]$ by unweighted least squares with the central frequencies. The last $2$ columns give the root mean square residual in aspect ratio, first with $a=90a_0$ and then with $e$ fitted.
+\begin{center}
+\renewcommand{\arraystretch}{1.065}
+\begin{tabular}{rrrrrr}
+\toprule
+Start (ms)&Points& Fitted $e$ & Implied $c_\parallel/c_\perp$ & Fixed & Fitted\\
+\midrule
+$4.5$&25&0.626&2.45&0.176&0.104\\
+$8$&18&0.606&2.37&0.191&0.117\\
+$10$&14&0.551&2.16&0.177&0.112\\
+$12$&10&0.496&1.99&0.169&0.117\\
+$14$&6&0.355&1.63&0.103&0.085\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The speed ratio inferred this way falls from $2.45$ to $1.63$. Moreover, repeating the fit at the $8$ corners of the quoted frequency box gives values of $e$ between $0.497$ and $0.769$ for all points, and between $0.264$ and $0.465$ for the last $6$. These are sensitivity tests. The largest absolute residuals over the $25$ readings are $0.293$ for $e=0.243$ and $0.216$ for the fitted $e=0.626$. By eye the vertical error bars in Figure 3(a) of \cite{D} have half-widths of order $0.2$ to $0.4$. Thus even the largest residuals are comparable with the plotted uncertainties. These unweighted fits ignore the errors of the widths and their possible correlations. We see no basis here for revising the measured scattering length.
+
+\subsection*{Image calibration}
+
+There is a further question. How important is the relative calibration of the $2$ axes of the image? An error in this calibration multiplies the whole curve by a constant. The following observation gives a way of measuring the resulting difficulty.
+
+\begin{prop}
+Let $A(e)$ be the vector of predicted aspect ratios at the observation times, assumed continuously differentiable in $e$. Let $b>0$ denote an unknown relative magnification, so the recorded vector is $bA(e)$. Put $h=A'(e)$. The smallest first order change in Euclidean norm per unit change of $e$, on allowing $b$ to vary, is
+\[
+ b\left\|h-\frac{\langle h,A\rangle}{\langle A,A\rangle} A\right\| .
+\]
+If this number is positive, $2$ of the observation times suffice to recover $b,e$ locally.
+\end{prop}
+
+\begin{proof}
+A unit change of $e$ and a change $\lambda$ of $b$ have differential $bh+\lambda A$. Minimizing the squared norm in $\lambda$ gives the formula. When the minimum is positive the columns $bh,A$ are independent. We can then select $2$ rows with nonzero determinant and apply the inverse function theorem.
+\end{proof}
+
+With known $b$ the corresponding change is $b\|h\|$. At $a=90a_0$ and the central frequencies of \cite{D} the quotient of the known and unknown calibration sensitivities is about $34$ for all $25$ times. It grows to $125$ for the last $6$. We computed $h$ by centered differences with steps $10^{-4}$ and $5\cdot10^{-5}$, obtaining the same rounded quotients. Thus discarding early images to avoid optical bias can leave a curve whose dependence on the interaction is almost entirely a change of scale.
+
+How large is the error for one calibrated image? Write $A_t=R_z(t)/R_x(t)$ and $q=c_\parallel/c_\perp$. At fixed frequencies the local factor taking relative errors in the aspect ratio to relative errors in the speed ratio is
+\[
+ \left|\frac{d\log q}{d\log A_t}\right|=
+ \frac{3}{2(1+2e)(1-e)}
+ \left|\frac{d\log A_t}{de}\right|^{-1}
+\]
+whenever the denominator is nonzero. We obtain the following estimates at the nominal parameters of Davletov et al.\ \cite{D}, using the same $2$ difference steps.
+\begin{center}
+\begin{tabular}{crrr}
+\toprule
+Time (ms)&$A_t$&$d\log A_t/de$&Error factor\\
+\midrule
+$0$&$0.1270$&$0.2930$&$4.55$\\
+$4.5$&$0.6959$&$0.2668$&$5.00$\\
+$10$&$1.3634$&$0.2770$&$4.81$\\
+$16.5$&$1.9718$&$0.2950$&$4.52$\\
+\bottomrule
+\end{tabular}
+\end{center}
+At equilibrium a $1\%$ change of the measured aspect ratio corresponds locally to about $4.6\%$ in the inferred speed ratio. Expansion makes the cloud easier to resolve, while the relative error factor stays much the same. The positive derivatives at the flight times give a local numerical check. They do not rule out a second solution at a very different scattering length. The uniqueness theorem for a single image concerns the first row only.
+
+For the second experiment \cite{K} we ask a different question. How closely can different interactions reproduce the displayed trend if the confinement is also inferred from the image ratios? We keep the same convention for the axes. To exhibit the ambiguity even with only $2$ adjustable frequencies, we impose $\nu_y=\sqrt{\nu_x\nu_z}$ for this test alone. At fixed $e$ we fit $\nu_x,\nu_z$ to the $36$ midpoints by least squares. The table gives all $3$ frequencies in Hz together with the speed ratio and the root mean square residual of each fit.
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+$e$ & $c_\parallel/c_\perp$ & $\nu_x$ & $\nu_y$ & $\nu_z$ & Residual\\
+\midrule
+0.15 & 1.24 & 50.15 & 78.31 & 122.30 & 0.055\\
+0.25 & 1.41 & 45.09 & 68.79 & 104.94 & 0.050\\
+0.40 & 1.73 & 38.00 & 56.51 & 84.06 & 0.050\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last $2$ fits give practically the same residual for appreciably different acoustic anisotropies. The frequencies in the table are examples from the model. Assigning them to the apparatus would require independent measurements.
+
+For reproducibility, we evaluated the ellipsoidal integrals by $48$ point Gauss--Legendre quadrature after putting $s=(\min_i r_i)^2(w^{-2}-1)$, $0<w<1$. We solved for the logarithms of the initial radii and integrated by the DOP853 method. For the $2$ curves on the left, doubling the quadrature order and tightening the relative tolerance from $2\cdot 10^{-10}$ to $10^{-12}$ changed the ratios at the observation times by less than $10^{-8}$. The relative drift of the free expansion energy there was also below $10^{-8}$.
+
+The most useful additions to these plots would be the individual widths with their errors, the $3$ trap frequencies at release, the field history and a calibration of the imaging axes. An absolute width would also restore the length scale lost on taking the ratio. This would allow an independent comparison with the speed of a sound pulse.
+
+There is a useful way of combining the 4 questions. Suppose we can image the cloud in the trap at several ages, always at the same field and confinement. Section \ref{shape} gives the central speed ratio from the initial shape. Section \ref{trap} predicts that the shape persists. It follows that we can use just the long axis throughout the decay. In the geometry considered here the quantities to compare are
+\[
+ \frac{c_x(t)}{c_x(0)},\qquad
+ \frac{R_x(t)}{R_x(0)},\qquad
+ \left(\frac{N(t)}{N(0)}\right)^{1/5}.
+\]
+All 3 must agree, independently of the loss law. A fixed magnification cancels in the middle quantity, just as a fixed efficiency for counting atoms cancels in the last one. Thus a repeated measurement of a single width already provides an independent check on the change of speed.
+
+We would first make this comparison near the beginning, middle and end of the decay, using short probes in separate preparations. A discrepancy would call for a study of the changing profile, or of the pulse itself, before fitting loss coefficients. If the comparison succeeds, a denser series can locate crossings using the square of any of these ratios. For instance a width ratio of $1/\sqrt{2}$ marks a halving of the central density. We would use $4$ levels with a separately measured one-body rate, and $5$ in its absence, as in Section \ref{background}. This leaves the shortest direction of the thulium cloud to the camera and the longest one to the sound wave.
+
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{0pt}
+\phantomsection\addcontentsline{toc}{section}{References}
+
+\bibitem{Rb} Astra and Lynx, Sound speed in a Lieb-Liniger gas of rubidium atoms, \href{https://doi.org/10.5281/zenodo.25500995}{\mbox{zenodo:25500995}} (2026).
+
+\bibitem{AP} P. Atkins and J. de Paula, \emph{Elements of Physical Chemistry}, 5th ed., Oxford University Press (2009).
+
+\bibitem{Dy} Banica 2.2 and Opus 5.6, Sound speeds in a supersolid gas of dysprosium atoms, \href{https://doi.org/10.5281/zenodo.25614074}{\mbox{zenodo:25614074}} (2026).
+
+\bibitem{C} G. Bismut, B. Laburthe-Tolra, E. Mar\'echal, P. Pedri, O. Gorceix and L. Vernac, Anisotropic excitation spectrum of a dipolar quantum Bose gas, \emph{Phys. Rev. Lett.} \textbf{109} (2012), 155302.
+
+\bibitem{B} I. Bouchoule, M. Schemmer and C. Henkel, Cooling phonon modes of a Bose condensate with uniform few body losses, \emph{SciPost Phys.} \textbf{5} (2018), 043.
+
+\bibitem{D} E.T. Davletov, V.V. Tsyganok, V.A. Khlebnikov, D.A. Pershin, D.V. Shaykin and A.V. Akimov, Machine learning for achieving Bose-Einstein condensation of thulium atoms, \emph{Phys. Rev. A} \textbf{102} (2020), 011302(R).
+
+\bibitem{E} C. Eberlein, S. Giovanazzi and D.H.J. O'Dell, Exact solution of the Thomas-Fermi equation for a trapped Bose-Einstein condensate with dipole-dipole interactions, \emph{Phys. Rev. A} \textbf{71} (2005), 033618.
+
+\bibitem{GAF} C.W. Gardiner, J.R. Anglin and T.I.A. Fudge, The stochastic Gross-Pitaevskii equation, \emph{J. Phys. B} \textbf{35} (2002), 1555--1582.
+
+\bibitem{Gio} S. Giovanazzi, P. Pedri, L. Santos, A. Griesmaier, M. Fattori, T. Koch, J. Stuhler and T. Pfau, Expansion dynamics of a dipolar Bose-Einstein condensate, \emph{Phys. Rev. A} \textbf{74} (2006), 013621.
+
+\bibitem{Gr} A. Griesmaier, J. Stuhler, T. Koch, M. Fattori, T. Pfau and S. Giovanazzi, Comparing contact and dipolar interactions in a Bose-Einstein condensate, \emph{Phys. Rev. Lett.} \textbf{97} (2006), 250402.
+
+\bibitem{HCW} M.-N.L. Huang, F.-C. Chang and W.K. Wong, $D$-optimal designs for polynomial regression without an intercept, \emph{Statist. Sinica} \textbf{5} (1995), 441--458.
+
+\bibitem{F} V.A. Khlebnikov, D.A. Pershin, V.V. Tsyganok, E.T. Davletov, I.S. Cojocaru, E.S. Fedorova, A.A. Buchachenko and A.V. Akimov, Random to chaotic statistic transformation in low-field Fano-Feshbach resonances of cold thulium atoms, \emph{Phys. Rev. Lett.} \textbf{123} (2019), 213402.
+
+\bibitem{K} D.A. Kumpilov, D.A. Pershin, I.S. Cojocaru, V.A. Khlebnikov, I.A. Pyrkh, A.E. Rudnev, E.A. Fedotova, K.A. Khoruzhii, P.A. Aksentsev, D.V. Gaifutdinov, A.K. Zykova, V.V. Tsyganok and A.V. Akimov, Inspiration from machine learning on the example of optimization of the Bose-Einstein condensate of thulium atoms in a 1064-nm trap, \emph{Phys. Rev. A} \textbf{109} (2024), 033313.
+
+\bibitem{Le} M. Lecomte, A. Journeaux, L. Renaud, J. Dalibard and R. Lopes, Loss features in ultracold $^{162}$Dy gases: Two- versus three-body processes, \emph{Phys. Rev. A} \textbf{109} (2024), 023319.
+
+\bibitem{O} D.H.J. O'Dell, S. Giovanazzi and C. Eberlein, Exact hydrodynamics of a trapped dipolar Bose-Einstein condensate, \emph{Phys. Rev. Lett.} \textbf{92} (2004), 250401.
+
+\bibitem{S} M. Schemmer and I. Bouchoule, Cooling a Bose gas by three-body losses, \emph{Phys. Rev. Lett.} \textbf{121} (2018), 200401.
+
+\bibitem{Sod} J. S\"oding, D. Gu\'ery-Odelin, P. Desbiolles, F. Chevy, H. Inamori and J. Dalibard, Three-body decay of a rubidium Bose-Einstein condensate, \emph{Appl. Phys. B} \textbf{69} (1999), 257--261.
+
+\bibitem{Ste} J. Steinhauer, Observation of quantum Hawking radiation and its entanglement in an analogue black hole, \emph{Nature Phys.} \textbf{12} (2016), 959--965.
+
+\bibitem{Tsy} V.V. Tsyganok, D.A. Pershin, V.A. Khlebnikov, D.A. Kumpilov, I.A. Pyrkh, A.E. Rudnev, E.A. Fedotova, D.V. Gaifudinov, I.S. Cojocaru, K.A. Khoruzhii, P.A. Aksentsev, A.K. Zykova and A.V. Akimov, Losses of thulium atoms from optical dipole traps operating at 532 and 1064 nm, \emph{Phys. Rev. A} \textbf{107} (2023), 023315.
+
+\bibitem{Un} W.G. Unruh, Experimental black-hole evaporation?, \emph{Phys. Rev. Lett.} \textbf{46} (1981), 1351--1353.
+
+\bibitem{W} S. W\"uster, Phonon background versus analog Hawking radiation in Bose-Einstein condensates, \emph{Phys. Rev. A} \textbf{78} (2008), 021601(R).
+
+\bibitem{Yama} M. Yamashita and T. Mukai, Stabilization of the number of Bose-Einstein-condensed atoms in evaporative cooling via three-body recombination loss, \emph{Phys. Rev. A} \textbf{68} (2003), 063601.
+
+\end{thebibliography}
+\end{document}
